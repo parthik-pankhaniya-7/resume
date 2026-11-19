@@ -1,9 +1,10 @@
-﻿# IDEs
+# IDEs
 .vscode/
 resume.code-workspace
 
-# Python scripts
+# Python scripts & test tools
 *.py
+tools/
 
 # Firebase
 .firebase/

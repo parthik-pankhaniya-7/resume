@@ -8,25 +8,25 @@
   <!-- Primary SEO -->
   <title>Parthik Pankhaniya | Full Stack .NET Developer</title>
   <meta name="description"
-    content="Parthik Pankhaniya — Full Stack .NET Developer in Rajkot, India. 3+ years building ASP.NET Core Web APIs, Angular frontends, SQL Server backends, and payment integrations with Clean Architecture. Available for hire.">
+    content="Parthik Pankhaniya — Full Stack .NET Developer with 3.8 years of experience building enterprise web applications using Angular, TypeScript, C#, ASP.NET Core, REST APIs, Entity Framework Core, and SQL Server. Available for hire.">
   <meta name="keywords"
-    content="Parthik Pankhaniya, Full Stack .NET Developer, .NET Developer Rajkot, ASP.NET Core Developer, Angular Developer, C# Developer, Web API Developer, SQL Server Developer, Clean Architecture, Microservices, .NET Developer India, hire .NET Core developer">
+    content="Parthik Pankhaniya, Full Stack .NET Developer, ASP.NET Core Developer, Angular Developer, SQL Server, AI Integration, C# Developer, .NET 10, Entity Framework Core, RESTful Web APIs, Clean Architecture, CQRS, Dapper, Hangfire, Microservices, WebSocket, Jenkins, IIS, Stripe, Razorpay, WhatsApp Business API, OpenAI API, Google AI API, Claude Code, GitHub Copilot, Rajkot Developer, hire .NET Core developer">
   <meta name="author" content="Parthik Pankhaniya">
   <meta name="robots" content="index, follow, max-image-preview:large, max-snippet:-1">
   <meta name="googlebot" content="index, follow">
-  <link rel="canonical" href="https://parthikpankhaniya.com/">
+  <link rel="canonical" href="https://parthik-portfolio.web.app/">
   <meta http-equiv="content-language" content="en-IN">
 
   <!-- Open Graph -->
   <meta property="og:type" content="profile">
-  <meta property="og:url" content="https://parthikpankhaniya.com/">
+  <meta property="og:url" content="https://parthik-portfolio.web.app/">
   <meta property="og:title" content="Parthik Pankhaniya | Full Stack .NET Developer">
   <meta property="og:description"
-    content="Full Stack .NET Developer in Rajkot, India. ASP.NET Core, Angular, Web API, and SQL Server. 3+ years building enterprise web applications with Clean Architecture.">
+    content="Full Stack .NET Developer with 3.8 years of experience building enterprise web applications using Angular, TypeScript, C#, ASP.NET Core, REST APIs, Entity Framework Core, and SQL Server.">
   <meta property="og:image" content="https://parthikpankhaniya.com/og-image.png">
   <meta property="og:image:width" content="1200">
   <meta property="og:image:height" content="630">
-  <meta property="og:image:alt" content="Parthik Pankhaniya — Full-Stack .NET & Angular Developer">
+  <meta property="og:image:alt" content="Parthik Pankhaniya — Full Stack .NET & Angular Developer">
   <meta property="og:site_name" content="Parthik Pankhaniya">
   <meta property="og:locale" content="en_IN">
   <meta property="profile:first_name" content="Parthik">
@@ -36,20 +36,20 @@
   <meta name="twitter:card" content="summary_large_image">
   <meta name="twitter:title" content="Parthik Pankhaniya | Full Stack .NET Developer">
   <meta name="twitter:description"
-    content="Full Stack .NET Developer with 3+ years experience. ASP.NET Core, Angular, and SQL Server specialist based in Rajkot, India.">
+    content="Full Stack .NET Developer with 3.8 years of experience building enterprise web applications using Angular, TypeScript, C#, ASP.NET Core, REST APIs, and SQL Server.">
   <meta name="twitter:image" content="https://parthikpankhaniya.com/og-image.png">
-  <meta name="twitter:image:alt" content="Parthik Pankhaniya — Full-Stack .NET Developer">
+  <meta name="twitter:image:alt" content="Parthik Pankhaniya — Full Stack .NET Developer">
 
   <!-- Primary favicon -->
-  <link rel="icon" type="image/svg+xml" href="/favicon.svg">
-  <link rel="icon" type="image/png" sizes="32x32" href="/favicon-32x32.png">
-  <link rel="icon" type="image/png" sizes="16x16" href="/favicon-16x16.png">
+  <link rel="icon" type="image/svg+xml" href="favicon.svg">
+  <link rel="icon" type="image/png" sizes="32x32" href="favicon-32x32.png">
+  <link rel="icon" type="image/png" sizes="16x16" href="favicon-16x16.png">
 
   <!-- iOS -->
-  <link rel="apple-touch-icon" sizes="180x180" href="/apple-touch-icon.png">
+  <link rel="apple-touch-icon" sizes="180x180" href="apple-touch-icon.png">
 
   <!-- Android / PWA -->
-  <link rel="manifest" href="/site.webmanifest">
+  <link rel="manifest" href="site.webmanifest">
   <meta name="theme-color" content="#C6FF33">
   <meta name="msapplication-TileColor" content="#07080A">
 
@@ -58,7 +58,7 @@
   <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
   <meta name="apple-mobile-web-app-title" content="Parthik Pankhaniya">
 
-  <!-- Search console verification (replace codes later) -->
+  <!-- Search console verification -->
   <meta name="google-site-verification" content="REPLACE_WITH_SEARCH_CONSOLE_CODE">
   <meta name="msvalidate.01" content="REPLACE_WITH_BING_CODE">
 
@@ -451,6 +451,21 @@
     }
 
     /* ─── HEADER ────────────────────────────────── */
+    .role-headline {
+      font-family: 'JetBrains Mono', monospace;
+      font-size: 13.5px;
+      font-weight: 600;
+      color: var(--lime);
+      letter-spacing: 0.02em;
+      margin-top: 0;
+      margin-bottom: 1.25rem;
+      display: inline-block;
+      padding: 4px 10px;
+      background: var(--lime-bg);
+      border: 1px solid var(--lime-bd);
+      border-radius: var(--radius);
+    }
+
     .hdr {
       padding: 1rem 1rem 1rem;
       border-bottom: 1px solid var(--border);
@@ -578,9 +593,10 @@
       gap: 7px;
       font-family: 'JetBrains Mono', monospace;
       font-size: 12px;
-      color: var(--text-muted);
+      color: #CBD5E1;
       min-height: 40px;
       min-width: 40px;
+      transition: color 0.2s ease;
     }
 
     .c-link:hover {
@@ -595,7 +611,8 @@
       width: 14px;
       height: 14px;
       flex-shrink: 0;
-      color: var(--text-muted);
+      color: #94A3B8;
+      transition: color 0.2s ease;
     }
 
     .c-link:hover svg {
@@ -1525,11 +1542,18 @@
 
     /* ─── MOBILE ≤480px ─── */
     @media (max-width: 480px) {
-      \n .hdr {
+      .role-headline {
+        font-size: 12px;
+        line-height: 1.5;
+        padding: 5px 8px;
+        margin-bottom: 1rem;
+      }
+
+      .hdr {
         padding: 1rem 1rem 1rem 1rem;
       }
 
-      \n .btn-row {
+      .btn-row {
         flex-direction: column;
         align-items: stretch;
       }
@@ -1652,17 +1676,367 @@
 
     @media print {
 
+      *,
+      *::before,
+      *::after {
+        background: transparent !important;
+        color: #111827 !important;
+        box-shadow: none !important;
+        text-shadow: none !important;
+      }
+
+      @page {
+        margin: 10mm 14mm;
+        size: A4 portrait;
+      }
+
+      #canvas-container,
+      .ambient-glow-1,
+      .ambient-glow-2,
+      .ambient-glow-3,
       .site-nav,
+      .nav-mobile-drawer,
+      .nav-mobile-toggle,
       .btn-row,
       .footer,
-      .skip-link {
+      .skip-link,
+      #services,
+      #code,
+      #faq,
+      #contact,
+      .stats-grid {
         display: none !important;
       }
 
       body,
       .page {
-        background: #fff !important;
-        color: #000 !important;
+        background: #ffffff !important;
+        color: #111827 !important;
+        font-size: 9.5pt !important;
+        line-height: 1.4 !important;
+        max-width: 100% !important;
+        border: none !important;
+        margin: 0 !important;
+        padding: 0 !important;
+      }
+
+      .body {
+        display: flex !important;
+        flex-direction: column !important;
+      }
+
+      .main,
+      .side {
+        display: contents !important;
+      }
+
+      #about {
+        order: 1 !important;
+      }
+
+      #skills {
+        order: 2 !important;
+      }
+
+      #experience {
+        order: 3 !important;
+      }
+
+      #projects {
+        order: 4 !important;
+      }
+
+      #education {
+        order: 5 !important;
+      }
+
+      #certifications {
+        order: 6 !important;
+      }
+
+      .hdr {
+        padding: 0 0 8pt 0 !important;
+        border-bottom: 1.5px solid #2563eb !important;
+        margin-bottom: 8pt !important;
+      }
+
+      .hdr>* {
+        opacity: 1 !important;
+        transform: none !important;
+        animation: none !important;
+      }
+
+      .status-text {
+        display: none !important;
+      }
+
+      h1 {
+        font-size: 22pt !important;
+        color: #0f172a !important;
+        margin-bottom: 3pt !important;
+        line-height: 1.05 !important;
+        text-align: center !important;
+      }
+
+      h1 br {
+        display: none !important;
+      }
+
+      h1 .accent {
+        color: #0f172a !important;
+        -webkit-text-fill-color: #0f172a !important;
+        margin-left: 6px !important;
+      }
+
+      .role-headline {
+        color: #1d4ed8 !important;
+        font-size: 10.5pt !important;
+        font-weight: 700 !important;
+        display: block !important;
+        text-align: center !important;
+        margin-top: 6pt !important;
+        margin-bottom: 6pt !important;
+        background: none !important;
+        border: none !important;
+        padding: 0 !important;
+      }
+
+      .tagline {
+        display: none !important;
+      }
+
+      .contact-strip {
+        display: flex !important;
+        justify-content: center !important;
+        flex-wrap: wrap !important;
+        gap: 3pt 12pt !important;
+        margin-bottom: 0 !important;
+      }
+
+      .c-link {
+        font-size: 8.5pt !important;
+        color: #374151 !important;
+        min-height: auto !important;
+      }
+
+      .c-link svg {
+        display: none !important;
+      }
+
+      h2.sec-title,
+      .sec-title {
+        color: #0f172a !important;
+        font-size: 10.5pt !important;
+        font-weight: 800 !important;
+        text-transform: uppercase !important;
+        letter-spacing: 0.05em !important;
+        border-bottom: 1px solid #2563eb !important;
+        padding-bottom: 2pt !important;
+        margin-top: 10pt !important;
+        margin-bottom: 5pt !important;
+        opacity: 1 !important;
+        transform: none !important;
+      }
+
+      .sec {
+        margin-bottom: 8pt !important;
+      }
+
+      .about-text p {
+        font-size: 9pt !important;
+        line-height: 1.38 !important;
+        margin-bottom: 4pt !important;
+        color: #1f2937 !important;
+      }
+
+      /* Skills in Print: Clean ATS category lines */
+      .skill-tier {
+        display: flex !important;
+        align-items: baseline !important;
+        margin-bottom: 2.5pt !important;
+        gap: 6pt !important;
+        page-break-inside: avoid !important;
+        break-inside: avoid !important;
+      }
+
+      .skill-tier-title {
+        color: #111827 !important;
+        font-size: 8.8pt !important;
+        font-weight: 700 !important;
+        min-width: 140pt !important;
+        flex-shrink: 0 !important;
+        margin-bottom: 0 !important;
+        text-transform: none !important;
+      }
+
+      .skill-tier-title::after {
+        content: ':';
+      }
+
+      .skill-tags {
+        display: inline !important;
+        margin: 0 !important;
+        gap: 0 !important;
+      }
+
+      .skill-tag {
+        display: inline !important;
+        background: none !important;
+        border: none !important;
+        color: #374151 !important;
+        font-size: 8.8pt !important;
+        padding: 0 !important;
+      }
+
+      .skill-tag::after {
+        content: ', ';
+        color: #4b5563;
+      }
+
+      .skill-tag:last-child::after {
+        content: '';
+      }
+
+      /* Experience in Print */
+      .exp,
+      .proj-card,
+      .edu-item,
+      .cert-card {
+        background: transparent !important;
+        border: none !important;
+        border-radius: 0 !important;
+        padding: 0 !important;
+        margin-bottom: 8pt !important;
+        page-break-inside: avoid !important;
+        break-inside: avoid !important;
+        opacity: 1 !important;
+        transform: none !important;
+      }
+
+      .exp-top,
+      .proj-top {
+        display: flex !important;
+        justify-content: space-between !important;
+        align-items: baseline !important;
+        margin-bottom: 2pt !important;
+      }
+
+      .exp-title,
+      .proj-title,
+      .edu-degree,
+      .cert-card-title {
+        color: #0f172a !important;
+        font-size: 9.8pt !important;
+        font-weight: 700 !important;
+      }
+
+      .exp-company,
+      .edu-school,
+      .cert-card-meta {
+        color: #374151 !important;
+        font-size: 8.8pt !important;
+      }
+
+      .exp-period,
+      .edu-meta {
+        color: #4b5563 !important;
+        font-size: 8.8pt !important;
+        font-weight: 600 !important;
+      }
+
+      .exp-list,
+      .proj-bullets {
+        margin: 2.5pt 0 !important;
+        padding-left: 14pt !important;
+        list-style: disc !important;
+      }
+
+      .exp-list li,
+      .proj-bullets li {
+        color: #374151 !important;
+        font-size: 8.8pt !important;
+        line-height: 1.35 !important;
+        margin-bottom: 2.5pt !important;
+        padding-left: 0 !important;
+      }
+
+      .exp-list li::before,
+      .proj-bullets li::before {
+        display: none !important;
+      }
+
+      .chips {
+        display: block !important;
+        font-size: 8.2pt !important;
+        color: #4b5563 !important;
+        margin-top: 2pt !important;
+      }
+
+      .chips::before {
+        content: 'Technologies: ';
+        font-weight: 700;
+        color: #111827;
+      }
+
+      .chip {
+        display: inline !important;
+        background: none !important;
+        border: none !important;
+        color: #4b5563 !important;
+        font-size: 8.2pt !important;
+        padding: 0 !important;
+      }
+
+      .chip::after {
+        content: ', ';
+      }
+
+      .chip:last-child::after {
+        content: '';
+      }
+
+      .proj-desc {
+        display: none !important;
+      }
+
+      .proj-type {
+        font-size: 8.5pt !important;
+        background: none !important;
+        border: none !important;
+        color: #6b7280 !important;
+      }
+
+      .proj-link {
+        display: none !important;
+      }
+
+      .cert-list {
+        gap: 3pt !important;
+      }
+
+      .cert-card {
+        padding: 0 !important;
+        margin-bottom: 2pt !important;
+      }
+
+      .cert-card-title {
+        display: inline !important;
+        font-size: 8.8pt !important;
+      }
+
+      .cert-card-title::before {
+        content: '• ';
+        font-weight: bold;
+      }
+
+      .cert-card-meta {
+        display: inline !important;
+        font-size: 8.8pt !important;
+        margin-left: 4pt !important;
+      }
+
+      .cert-card-meta::before {
+        content: '— ';
       }
     }
 
@@ -1677,20 +2051,192 @@
       white-space: nowrap;
       border: 0;
     }
+
+    /* ═════════════════════════════════════════════
+       APPLE LIQUID GLASS & FUTURISTIC AESTHETIC
+       ═════════════════════════════════════════════ */
+
+    #canvas-container {
+      position: fixed;
+      top: 0;
+      left: 0;
+      width: 100vw;
+      height: 100vh;
+      pointer-events: none;
+      z-index: 0;
+      overflow: hidden;
+    }
+
+    #webgl-canvas {
+      width: 100%;
+      height: 100%;
+      display: block;
+    }
+
+    .ambient-glow-1 {
+      position: fixed;
+      top: -15vh;
+      left: -10vw;
+      width: 55vw;
+      height: 55vh;
+      background: radial-gradient(circle, rgba(0, 240, 255, 0.08) 0%, transparent 70%);
+      pointer-events: none;
+      z-index: -2;
+      filter: blur(50px);
+    }
+
+    .ambient-glow-2 {
+      position: fixed;
+      top: 35vh;
+      right: -10vw;
+      width: 50vw;
+      height: 50vh;
+      background: radial-gradient(circle, rgba(198, 255, 51, 0.07) 0%, transparent 70%);
+      pointer-events: none;
+      z-index: -2;
+      filter: blur(50px);
+    }
+
+    .ambient-glow-3 {
+      position: fixed;
+      bottom: -15vh;
+      left: 20vw;
+      width: 60vw;
+      height: 50vh;
+      background: radial-gradient(circle, rgba(16, 185, 129, 0.06) 0%, transparent 70%);
+      pointer-events: none;
+      z-index: -2;
+      filter: blur(60px);
+    }
+
+    body {
+      background: #07080A;
+      position: relative;
+    }
+
+    .page {
+      position: relative;
+      z-index: 1;
+      background: transparent !important;
+      backdrop-filter: none !important;
+      -webkit-backdrop-filter: none !important;
+    }
+
+    /* Ambient glows kept ultra-subtle for deep space contrast (matching Image 2) */
+    .ambient-glow-1,
+    .ambient-glow-2,
+    .ambient-glow-3 {
+      display: none !important;
+    }
+
+    .side {
+      background: rgba(9, 11, 14, 0.65) !important;
+      backdrop-filter: blur(14px) !important;
+      -webkit-backdrop-filter: blur(14px) !important;
+    }
+
+    .site-nav {
+      background: rgba(7, 8, 10, 0.75) !important;
+      backdrop-filter: blur(20px) saturate(190%) !important;
+      -webkit-backdrop-filter: blur(20px) saturate(190%) !important;
+      border-bottom: 1px solid rgba(255, 255, 255, 0.08) !important;
+      box-shadow: 0 4px 30px rgba(0, 0, 0, 0.35) !important;
+    }
+
+    .exp,
+    .proj-card,
+    .service-card,
+    .contact-card,
+    .cert-card,
+    .code-window,
+    .stats-grid {
+      position: relative;
+      background: radial-gradient(500px circle at var(--mouse-x, -500px) var(--mouse-y, -500px),
+          rgba(198, 255, 51, 0.08),
+          transparent 40%), rgba(15, 17, 21, 0.64) !important;
+      backdrop-filter: blur(16px) saturate(180%) !important;
+      -webkit-backdrop-filter: blur(16px) saturate(180%) !important;
+      border: 1px solid rgba(255, 255, 255, 0.08) !important;
+      box-shadow: inset 0 1px 1px 0 rgba(255, 255, 255, 0.14),
+        inset 0 0 20px 0 rgba(198, 255, 51, 0.02),
+        0 12px 32px -4px rgba(0, 0, 0, 0.45) !important;
+      transition: transform 0.35s cubic-bezier(0.16, 1, 0.3, 1),
+        border-color 0.3s ease,
+        box-shadow 0.35s ease !important;
+    }
+
+    .exp:hover,
+    .proj-card:hover,
+    .service-card:hover,
+    .contact-card:hover,
+    .cert-card:hover {
+      border-color: rgba(198, 255, 51, 0.35) !important;
+      transform: translateY(-3px) scale(1.006) !important;
+      box-shadow: inset 0 1px 2px 0 rgba(255, 255, 255, 0.22),
+        0 20px 40px -10px rgba(0, 0, 0, 0.6),
+        0 0 25px 0 rgba(198, 255, 51, 0.12) !important;
+    }
+
+    .exp.current {
+      border-color: rgba(198, 255, 51, 0.32) !important;
+      box-shadow: inset 0 1px 1px 0 rgba(255, 255, 255, 0.18),
+        inset 0 0 25px 0 rgba(198, 255, 51, 0.04),
+        0 14px 36px -4px rgba(0, 0, 0, 0.5) !important;
+    }
+
+    .chip,
+    .skill-tag {
+      background: rgba(22, 25, 32, 0.68) !important;
+      backdrop-filter: blur(8px) !important;
+      -webkit-backdrop-filter: blur(8px) !important;
+      border: 1px solid rgba(255, 255, 255, 0.08) !important;
+      transition: all 0.25s cubic-bezier(0.16, 1, 0.3, 1) !important;
+    }
+
+    .chip:hover,
+    .skill-tag:hover {
+      border-color: var(--lime) !important;
+      background: rgba(198, 255, 51, 0.09) !important;
+      color: var(--white) !important;
+      box-shadow: 0 0 12px rgba(198, 255, 51, 0.2) !important;
+    }
+
+    .skill-tag.strong {
+      background: rgba(198, 255, 51, 0.1) !important;
+      border-color: rgba(198, 255, 51, 0.32) !important;
+      color: var(--lime) !important;
+    }
+
+    .btn.primary {
+      box-shadow: 0 0 20px rgba(198, 255, 51, 0.25);
+      transition: transform 0.25s ease, box-shadow 0.25s ease;
+    }
+
+    .btn.primary:hover {
+      transform: translateY(-2px);
+      box-shadow: 0 0 30px rgba(198, 255, 51, 0.45);
+    }
+
+    .btn.outline {
+      backdrop-filter: blur(10px);
+      -webkit-backdrop-filter: blur(10px);
+      background: rgba(15, 17, 21, 0.5);
+    }
   </style>
 
+  <!-- Structured Data: JSON-LD -->
   <script type="application/ld+json">
 {
   "@context": "https://schema.org",
   "@type": "Person",
-  "@id": "https://parthikpankhaniya.com/#person",
+  "@id": "https://parthik-portfolio.web.app/#person",
   "name": "Parthik Pankhaniya",
   "givenName": "Parthik",
   "familyName": "Pankhaniya",
-  "url": "https://parthikpankhaniya.com/",
+  "url": "https://parthik-portfolio.web.app/",
   "image": "https://parthikpankhaniya.com/og-image.png",
-  "jobTitle": "Software Engineer",
-  "description": "Full Stack .NET Developer with 3+ years of experience building enterprise web applications using ASP.NET Core, C#, Angular, and SQL Server. Based in Rajkot, India.",
+  "jobTitle": "Full Stack .NET Developer",
+  "description": "Full Stack .NET Developer with 3.8 years of experience building enterprise web applications using Angular, TypeScript, C#, ASP.NET Core, REST APIs, Entity Framework Core, and SQL Server. Experienced in frontend-backend integration, AI-assisted development, SQL Server database optimization, and production deployments with Jenkins and IIS.",
   "email": "mailto:parthikpk0001@gmail.com",
   "telephone": "+918780506484",
   "address": {
@@ -1702,35 +2248,111 @@
   "worksFor": {
     "@type": "Organization",
     "name": "Multiicon",
-    "url": "https://multiicon.in"
+    "url": "https://multiicon.in",
+    "location": {
+      "@type": "Place",
+      "address": {
+        "@type": "PostalAddress",
+        "addressLocality": "Rajkot",
+        "addressRegion": "Gujarat",
+        "addressCountry": "IN"
+      }
+    }
   },
   "alumniOf": [
-    { "@type": "EducationalOrganization", "name": "B. H. Gardi College of Engineering & Technology" },
-    { "@type": "EducationalOrganization", "name": "Government Polytechnic Rajkot" }
+    {
+      "@type": "EducationalOrganization",
+      "name": "B. H. Gardi College of Engineering & Technology",
+      "department": "Information Technology",
+      "award": "B.Tech, Information Technology (CGPA: 8.50)"
+    },
+    {
+      "@type": "EducationalOrganization",
+      "name": "Government Polytechnic Rajkot",
+      "department": "Information Technology",
+      "award": "Diploma, Information Technology (CGPA: 7.80)"
+    }
+  ],
+  "hasCredential": [
+    {
+      "@type": "EducationalOccupationalCredential",
+      "name": "Introduction to Generative AI",
+      "credentialCategory": "Certificate",
+      "recognizedBy": { "@type": "Organization", "name": "Google" }
+    },
+    {
+      "@type": "EducationalOccupationalCredential",
+      "name": "Introduction to Large Language Models",
+      "credentialCategory": "Certificate",
+      "recognizedBy": { "@type": "Organization", "name": "Google" }
+    },
+    {
+      "@type": "EducationalOccupationalCredential",
+      "name": "Introduction to Responsible AI",
+      "credentialCategory": "Certificate",
+      "recognizedBy": { "@type": "Organization", "name": "Google" }
+    }
   ],
   "knowsAbout": [
-    ".NET Core",
     "C#",
-    "ASP.NET Core",
-    "Web API",
-    "Angular",
     "TypeScript",
+    "JavaScript",
+    "SQL",
+    "HTML5",
+    "CSS3",
+    "Angular",
+    "Single-Page Applications",
+    "Responsive UI",
+    "jQuery",
+    "ASP.NET Core",
+    ".NET 10",
+    ".NET 8/9",
+    "ASP.NET MVC",
+    "RESTful Web APIs",
     "Entity Framework Core",
-    "SQL Server",
-    "RESTful APIs",
+    "LINQ",
+    "Dapper",
+    "Hangfire",
+    "Microsoft SQL Server",
+    "Stored Procedures",
+    "Query Optimization",
+    "Indexing",
     "Clean Architecture",
-    "Microservices",
     "CQRS",
+    "Repository Pattern",
+    "Dependency Injection",
     "JWT Authentication",
-    "Payment Gateway Integration",
+    "Role-Based Authorization",
+    "Google OAuth",
     "Stripe",
     "Razorpay",
+    "PayPal",
     "WhatsApp Business API",
-    "AI-Assisted Development"
+    "OpenAI API",
+    "Google AI API",
+    "Webhooks",
+    "Visual Studio",
+    "Git",
+    "GitHub",
+    "Postman",
+    "SSMS",
+    "Swagger",
+    "IIS",
+    "Jenkins",
+    "Claude Code",
+    "ChatGPT Codex",
+    "Google Gemini",
+    "GitHub Copilot",
+    "WebSocket Communication",
+    "Application Licensing",
+    "Audit Logging",
+    "Serilog Logging",
+    "Production Troubleshooting"
   ],
   "sameAs": [
     "https://linkedin.com/in/parthik-pankhaniya",
-    "https://github.com/parthik-pankhaniya-7"
+    "https://github.com/parthik-pankhaniya-7",
+    "https://parthik-portfolio.web.app"
   ]
 }
 </script>
@@ -1739,10 +2361,10 @@
 {
   "@context": "https://schema.org",
   "@type": "WebSite",
-  "@id": "https://parthikpankhaniya.com/#website",
-  "url": "https://parthikpankhaniya.com/",
-  "name": "Parthik Pankhaniya — .NET Core & Angular Developer",
-  "publisher": { "@id": "https://parthikpankhaniya.com/#person" },
+  "@id": "https://parthik-portfolio.web.app/#website",
+  "url": "https://parthik-portfolio.web.app/",
+  "name": "Parthik Pankhaniya — Full Stack .NET Developer",
+  "publisher": { "@id": "https://parthik-portfolio.web.app/#person" },
   "inLanguage": "en-IN"
 }
 </script>
@@ -1751,10 +2373,10 @@
 {
   "@context": "https://schema.org",
   "@type": "ProfilePage",
-  "url": "https://parthikpankhaniya.com/",
-  "name": "Parthik Pankhaniya — Portfolio",
-  "mainEntity": { "@id": "https://parthikpankhaniya.com/#person" },
-  "dateModified": "2026-10-05",
+  "url": "https://parthik-portfolio.web.app/",
+  "name": "Parthik Pankhaniya — Portfolio & Resume",
+  "mainEntity": { "@id": "https://parthik-portfolio.web.app/#person" },
+  "dateModified": "2026-11-19",
   "inLanguage": "en-IN"
 }
 </script>
@@ -1763,11 +2385,11 @@
 {
   "@context": "https://schema.org",
   "@type": "Service",
-  "name": "Full-Stack Web Development — .NET Core & Angular",
-  "provider": { "@id": "https://parthikpankhaniya.com/#person" },
-  "areaServed": ["IN", "US", "GB", "AE"],
-  "serviceType": "Full-Stack Software Development",
-  "description": "Custom .NET Core backends, Angular frontends, REST APIs, payment gateway integrations, and SQL Server database design."
+  "name": "Full-Stack Web Development — .NET 10 & Angular",
+  "provider": { "@id": "https://parthik-portfolio.web.app/#person" },
+  "areaServed": ["IN", "US", "GB", "AE", "Global"],
+  "serviceType": "Enterprise Full-Stack Software Development",
+  "description": "Full stack enterprise web applications with Angular, .NET 10, ASP.NET Core Web APIs, SQL Server optimization, AI integrations, and payment gateways."
 }
 </script>
 
@@ -1781,7 +2403,7 @@
       "name": "What is your typical project timeline and availability?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "Small integrations or bug fixes usually take 1 to 2 weeks. Full web applications or major backend builds typically take 4 to 8 weeks depending on scope."
+        "text": "Small integrations or bug fixes usually take 1 to 2 weeks. Full web applications or major backend builds typically take 4 to 8 weeks depending on scope. I am available for full-time roles and contract work."
       }
     },
     {
@@ -1789,7 +2411,7 @@
       "name": "Can you work with existing codebases and legacy .NET projects?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "Yes. I regularly work in existing repositories, refactor older .NET Framework or ASP.NET Core apps, resolve performance bottlenecks, and build new endpoints without disrupting current systems."
+        "text": "Yes. I regularly work in existing repositories, refactor older .NET Framework or ASP.NET Core apps, resolve performance bottlenecks, upgrade dependencies, and build new endpoints without disrupting current systems."
       }
     },
     {
@@ -1805,7 +2427,7 @@
       "name": "How do you diagnose and optimize database bottlenecks in SQL Server?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "I start with execution plans in SSMS to pinpoint expensive table scans, missing indexes, and suboptimal joins. For high-throughput endpoints, I migrate critical paths to indexed views or optimized stored procedures."
+        "text": "I start with execution plans in SSMS to pinpoint expensive table scans, missing indexes, and suboptimal joins. When using EF Core, I audit generated queries for N+1 issues and excessive eager loading. For high-throughput endpoints, I migrate critical paths to indexed views, optimized stored procedures, or lightweight Dapper queries."
       }
     },
     {
@@ -1813,7 +2435,7 @@
       "name": "How do you ensure payment webhook integrations remain resilient?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "Every payload is validated against secret HMAC signatures, logged with external event IDs, and processed within database transactions with idempotency locks to prevent double-charging or double-fulfillment."
+        "text": "I treat all incoming webhooks from Stripe and Razorpay as potentially delayed, duplicated, or out-of-order. Every payload is validated against secret HMAC signatures, logged with external event IDs, and processed within database transactions with idempotency locks to guarantee customers are never double-charged or double-fulfilled."
       }
     },
     {
@@ -1821,7 +2443,7 @@
       "name": "How do you collaborate with distributed and remote engineering teams?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "I work asynchronously with thorough pull requests, clean commit histories, and task boards, paired with concise daily updates. Working from India (IST / UTC+5:30), my workday overlaps with European mornings and US evenings."
+        "text": "I work asynchronously with thorough pull requests, clean commit histories, and task boards, paired with concise daily updates. Working from India (IST / UTC+5:30), my workday overlaps conveniently with European mornings and US evenings, and I keep flexible hours for sprint planning and architectural syncs."
       }
     },
     {
@@ -1829,7 +2451,7 @@
       "name": "What architecture pattern do you prefer for ASP.NET Core backends?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "For non-trivial applications, I structure backends using Clean Architecture with CQRS via MediatR, isolating core business rules from infrastructure details. For smaller utility microservices, I take a pragmatic vertical-slice approach."
+        "text": "For non-trivial applications, I structure backends using Clean Architecture with CQRS via MediatR, isolating core business rules from infrastructure details like EF Core and external APIs. For smaller utility microservices, I take a pragmatic vertical-slice approach to minimize boilerplate while preserving testability."
       }
     }
   ]
@@ -1839,6 +2461,14 @@
 </head>
 
 <body>
+  <!-- Futuristic 3D Particle Canvas & Ambient Atmospheric Lighting -->
+  <div id="canvas-container" aria-hidden="true">
+    <div class="ambient-glow-1"></div>
+    <div class="ambient-glow-2"></div>
+    <div class="ambient-glow-3"></div>
+    <canvas id="webgl-canvas"></canvas>
+  </div>
+
 
   <!-- Skip to content -->
   <a href="#main-content" class="skip-link">Skip to content</a>
@@ -1852,13 +2482,24 @@
       </a>
 
       <div class="nav-links">
-        <a href="#services" class="nav-link">Services</a>
+        <a href="#about" class="nav-link">Summary</a>
         <a href="#experience" class="nav-link">Experience</a>
-        <a href="#projects" class="nav-link">Projects</a>
-        <a href="#code" class="nav-link">Code</a>
         <a href="#skills" class="nav-link">Skills</a>
+        <a href="#projects" class="nav-link">Projects</a>
         <a href="#education" class="nav-link">Education</a>
         <a href="#contact" class="nav-link">Contact</a>
+        <a href="Parthik_Pankhaniya_FullStack_DotNet_Resume.pdf"
+          download="Parthik_Pankhaniya_FullStack_DotNet_Resume.pdf" class="nav-link"
+          style="color:var(--lime);border:1px solid var(--lime-bd);background:var(--lime-bg);"
+          aria-label="Download Resume PDF">
+          <svg viewBox="0 0 24 24" width="13" height="13" fill="none" stroke="currentColor" stroke-width="2"
+            style="margin-right:5px;" aria-hidden="true">
+            <path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"></path>
+            <polyline points="7 10 12 15 17 10"></polyline>
+            <line x1="12" y1="15" x2="12" y2="3"></line>
+          </svg>
+          Resume PDF
+        </a>
       </div>
 
       <button type="button" class="nav-mobile-toggle" id="nav-mobile-toggle" onclick="toggleMobileNav()"
@@ -1872,14 +2513,15 @@
     <!-- Mobile Navigation Drawer -->
     <div class="nav-mobile-drawer" id="nav-mobile-drawer">
       <div class="mobile-drawer-inner">
-        <a href="#services" class="mobile-nav-link" onclick="closeMobileNav()">Services</a>
+        <a href="#about" class="mobile-nav-link" onclick="closeMobileNav()">Summary</a>
         <a href="#experience" class="mobile-nav-link" onclick="closeMobileNav()">Experience</a>
-        <a href="#projects" class="mobile-nav-link" onclick="closeMobileNav()">Projects</a>
-        <a href="#code" class="mobile-nav-link" onclick="closeMobileNav()">Code</a>
         <a href="#skills" class="mobile-nav-link" onclick="closeMobileNav()">Skills</a>
+        <a href="#projects" class="mobile-nav-link" onclick="closeMobileNav()">Projects</a>
         <a href="#education" class="mobile-nav-link" onclick="closeMobileNav()">Education</a>
-        <a href="#faq" class="mobile-nav-link" onclick="closeMobileNav()">FAQ</a>
         <a href="#contact" class="mobile-nav-link" onclick="closeMobileNav()">Contact</a>
+        <a href="Parthik_Pankhaniya_FullStack_DotNet_Resume.pdf"
+          download="Parthik_Pankhaniya_FullStack_DotNet_Resume.pdf" class="mobile-nav-link"
+          style="color:var(--lime);border-color:var(--lime-bd);" onclick="closeMobileNav()">Download Resume PDF</a>
       </div>
     </div>
   </nav>
@@ -1889,32 +2531,65 @@
     <!-- Header -->
     <header class="hdr">
       <div class="status-text">
+        <span class="dot" aria-hidden="true"></span>
         Open to full-time roles and contract work
       </div>
 
       <h1>Parthik<br><span class="accent">Pankhaniya</span></h1>
 
+      <div class="role-headline">
+        Full Stack .NET Developer | ASP.NET Core | Angular | SQL Server | AI Integration
+      </div>
+
       <p class="tagline">
-        Full Stack .NET Developer with <span class="exp-years">3+</span>
-        years of experience building enterprise web applications on
-        ASP.NET Core, C#, Angular, and SQL Server. I've shipped 10+
-        production-grade projects — payment integrations, RESTful APIs,
-        and Clean Architecture backends. Currently at Multiicon in Rajkot,
-        India.
-      </p>
-      <p class="sr-only">
-        Parthik Pankhaniya is a Full Stack .NET Developer based in Rajkot,
-        Gujarat, India, specializing in ASP.NET Core, C#, Angular,
-        TypeScript, Entity Framework Core, and SQL Server. He has <span class="exp-years">3+</span> years of experience
-        building enterprise web applications, RESTful Web
-        APIs, payment gateway integrations (Stripe, Razorpay, PayPal),
-        and Clean Architecture backends. Available for hire as a .NET Core
-        developer, ASP.NET Core developer, or Angular developer on
-        freelance and contract engagements.
+        Full Stack .NET Developer with <span class="exp-years">3.8</span> years of experience building enterprise web
+        applications using Angular, TypeScript, C#, ASP.NET Core, REST APIs, Entity Framework Core, and SQL Server.
+        Experienced in frontend-backend integration, AI-assisted development, SQL Server database optimization, and
+        production deployments with Jenkins and IIS, plus payment gateway integrations and AI-powered applications.
+        Delivered 10+ client projects with a focus on scalability, reliability, and maintainable code.
       </p>
 
+      <!-- ATS-Dedicated Machine Readable Data Block -->
+      <div class="sr-only" aria-hidden="false">
+        <p>
+          Parthik Pankhaniya is a Full Stack .NET Developer based in Rajkot, Gujarat, India. Phone: +91 87805 06484.
+          Email: parthikpk0001@gmail.com. LinkedIn: linkedin.com/in/parthik-pankhaniya. GitHub:
+          github.com/parthik-pankhaniya-7. Portfolio: parthik-portfolio.web.app.
+        </p>
+        <p>
+          PROFESSIONAL SUMMARY: Full Stack .NET Developer with 3.8 years of experience building enterprise web
+          applications using Angular, TypeScript, C#, ASP.NET Core, REST APIs, Entity Framework Core, and SQL Server.
+          Experienced in frontend-backend integration, AI-assisted development, SQL Server database optimization, and
+          production deployments with Jenkins and IIS, plus payment gateway integrations and AI-powered applications.
+          Delivered 10+ client projects with a focus on scalability, reliability, and maintainable code.
+        </p>
+        <p>
+          TECHNICAL SKILLS:
+          Languages: C#, TypeScript, JavaScript, SQL, HTML5, CSS3.
+          Frontend: Angular, TypeScript, JavaScript, Single-Page Applications, Responsive UI, jQuery, HTML, CSS.
+          Backend: ASP.NET Core, .NET 8/9/10, ASP.NET MVC, RESTful Web APIs, Entity Framework Core, LINQ, Dapper,
+          Hangfire.
+          Databases: Microsoft SQL Server, Stored Procedures, Query Optimization, Indexing.
+          Architecture and Security: Clean Architecture, CQRS, Repository Pattern, Dependency Injection, JWT
+          Authentication, Role-Based Authorization, Google OAuth.
+          Integrations: Stripe, Razorpay, PayPal, WhatsApp Business API, OpenAI API, Google AI API, Webhooks.
+          Tools and Deployment: Visual Studio, Git, GitHub, Postman, SSMS, Swagger, IIS, Jenkins.
+          AI-Powered Development Tools: Claude Code, ChatGPT Codex, Google Gemini, GitHub Copilot.
+          Additional Experience: WebSocket Communication, Application Licensing, Audit Logging, Serilog Logging,
+          Production Troubleshooting.
+        </p>
+      </div>
+
       <div class="contact-strip">
-        <a href="mailto:parthikpk0001@gmail.com?subject=Project%20Inquiry%20via%20Portfolio&body=Hi%20Parthik%2C%0A%0AI%20came%20across%20your%20portfolio%20and%20I%27m%20interested%20in%20discussing%20a%20potential%20project.%0A%0A-%20Project%20Type%2FRole%3A%20%0A-%20Expected%20Timeline%3A%20%0A-%20Budget%20Range%3A%20%0A%0ALet%20me%20know%20when%20you%20might%20be%20available%20for%20a%20brief%20call.%0A%0AThanks%2C"
+        <span class="c-link">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+            <path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z" />
+            <circle cx="12" cy="10" r="3" />
+          </svg>
+          Rajkot, Gujarat, India (Open to remote)
+        </span>
+
+        <a href="mailto:parthikpk0001@gmail.com?subject=Project%20Inquiry%20via%20Portfolio&body=Hi%20Parthik%2C%0A%0AI%20came%20across%20your%20resume%20and%20portfolio%20and%20I%27d%20like%20to%20discuss%20an%20opportunity%20with%20you."
           class="c-link">
           <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
             <path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z" />
@@ -1923,7 +2598,15 @@
           parthikpk0001@gmail.com
         </a>
 
-        <a href="https://wa.me/918780506484?text=Hi%20Parthik%2C%0A%0AI%20came%20across%20your%20portfolio%20and%20I%27m%20interested%20in%20discussing%20a%20potential%20project%20or%20opportunity%20with%20you.%20Are%20you%20available%20for%20a%20brief%20chat%3F"
+        <a href="tel:+918780506484" class="c-link">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+            <path
+              d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z" />
+          </svg>
+          +91 87805 06484
+        </a>
+
+        <a href="https://wa.me/918780506484?text=Hi%20Parthik%2C%0A%0AI%20came%20across%20your%20portfolio%20and%20resume.%20Are%20you%20available%20for%20a%20brief%20chat%3F"
           target="_blank" rel="noopener noreferrer" class="c-link">
           <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
             <path
@@ -1938,7 +2621,7 @@
             <path
               d="M19 3a2 2 0 0 1 2 2v14a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h14m-.5 15.5v-5.3a3.26 3.26 0 0 0-3.26-3.26c-.85 0-1.84.52-2.28 1.3v-1.11h-2.79v8.37h2.79v-4.93c0-.77.62-1.4 1.39-1.4a1.4 1.4 0 0 1 1.4 1.4v4.93h2.75M6.46 8.76c-.95 0-1.72-.78-1.72-1.73s.77-1.73 1.72-1.73a1.73 1.73 0 0 1 0 3.46m1.4 9.74v-8.37H5.06v8.37h2.8z" />
           </svg>
-          LinkedIn
+          linkedin.com/in/parthik-pankhaniya
         </a>
 
         <a href="https://github.com/parthik-pankhaniya-7" target="_blank" rel="me noopener noreferrer" class="c-link">
@@ -1946,24 +2629,36 @@
             <path
               d="M12 2A10 10 0 0 0 2 12c0 4.42 2.87 8.17 6.84 9.5.5.08.66-.23.66-.5v-1.69c-2.77.6-3.36-1.34-3.36-1.34-.46-1.16-1.11-1.47-1.11-1.47-.91-.62.07-.6.07-.6 1 .07 1.53 1.03 1.53 1.03.87 1.52 2.34 1.07 2.91.83.1-.65.35-1.09.63-1.34-2.22-.25-4.55-1.11-4.55-4.92 0-1.11.38-2 1.03-2.71-.1-.25-.45-1.29.1-2.64 0 0 .84-.27 2.75 1.02.79-.22 1.65-.33 2.5-.33.85 0 1.71.11 2.5.33 1.91-1.29 2.75-1.02 2.75-1.02.55 1.35.2 2.39.1 2.64.65.71 1.03 1.6 1.03 2.71 0 3.82-2.34 4.66-4.57 4.91.36.31.69.92.69 1.85V21c0 .27.16.59.67.5C19.14 20.16 22 16.42 22 12A10 10 0 0 0 12 2z" />
           </svg>
-          GitHub
+          github.com/parthik-pankhaniya-7
         </a>
 
-        <span class="c-link">
+        <a href="https://parthik-portfolio.web.app" target="_blank" rel="noopener noreferrer" class="c-link">
           <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
-            <path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z" />
-            <circle cx="12" cy="10" r="3" />
+            <circle cx="12" cy="12" r="10" />
+            <line x1="2" y1="12" x2="22" y2="12" />
+            <path d="M12 2a15.3 15.3 0 0 1 4 10 15.3 15.3 0 0 1-4 10 15.3 15.3 0 0 1-4-10 15.3 15.3 0 0 1 4-10z" />
           </svg>
-          Rajkot, Gujarat, India (Open to remote)
-        </span>
+          parthik-portfolio.web.app
+        </a>
       </div>
 
       <div class="btn-row">
-        <a href="mailto:parthikpk0001@gmail.com?subject=Project%20Inquiry%20via%20Portfolio&body=Hi%20Parthik%2C%0A%0AI%20came%20across%20your%20portfolio%20and%20I%27m%20interested%20in%20discussing%20a%20potential%20project.%0A%0A-%20Project%20Type%2FRole%3A%20%0A-%20Expected%20Timeline%3A%20%0A-%20Budget%20Range%3A%20%0A%0ALet%20me%20know%20when%20you%20might%20be%20available%20for%20a%20brief%20call.%0A%0AThanks%2C"
-          class="btn primary">
+        <a href="Parthik_Pankhaniya_FullStack_DotNet_Resume.pdf"
+          download="Parthik_Pankhaniya_FullStack_DotNet_Resume.pdf" class="btn primary"
+          aria-label="Download Full Resume as PDF">
+          <svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="2"
+            aria-hidden="true">
+            <path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"></path>
+            <polyline points="7 10 12 15 17 10"></polyline>
+            <line x1="12" y1="15" x2="12" y2="3"></line>
+          </svg>
+          Download Resume (PDF)
+        </a>
+        <a href="mailto:parthikpk0001@gmail.com?subject=Project%20Inquiry%20via%20Portfolio&body=Hi%20Parthik%2C%0A%0AI%20came%20across%20your%20resume%20and%20portfolio%20and%20would%20like%20to%20connect."
+          class="btn outline">
           Email me
         </a>
-        <a href="https://wa.me/918780506484?text=Hi%20Parthik%2C%0A%0AI%20came%20across%20your%20portfolio%20and%20I%27m%20interested%20in%20discussing%20a%20potential%20project%20or%20opportunity%20with%20you.%20Are%20you%20available%20for%20a%20brief%20chat%3F"
+        <a href="https://wa.me/918780506484?text=Hi%20Parthik%2C%0A%0AI%20came%20across%20your%20resume%20and%20portfolio.%20Are%20you%20available%20for%20a%20brief%20chat%3F"
           target="_blank" rel="noopener noreferrer" class="btn outline">
           WhatsApp
         </a>
@@ -1982,7 +2677,7 @@
         <!-- Stats Grid (At top of main column) -->
         <div class="stats-grid">
           <div class="stat">
-            <div class="stat-num exp-years">3+</div>
+            <div class="stat-num exp-years">3.8</div>
             <div class="stat-label">Years Experience</div>
           </div>
           <div class="stat">
@@ -1991,47 +2686,49 @@
           </div>
           <div class="stat">
             <div class="stat-num">4</div>
-            <div class="stat-label">Companies & Teams</div>
+            <div class="stat-label">Companies &amp; Teams</div>
           </div>
         </div>
 
-        <!-- 1. ABOUT SECTION -->
-        <section class="sec" id="about">
-          <h2 class="sec-title">About</h2>
+        <!-- 1. PROFESSIONAL SUMMARY -->
+        <section class="sec" id="about" aria-labelledby="summary-heading">
+          <h2 class="sec-title" id="summary-heading">Professional Summary</h2>
           <div class="about-text">
             <p>
-              I'm Parthik Pankhaniya, a full-stack developer based in Rajkot, India. I've been building web applications
-              since 2023, primarily focusing on backend development with .NET Core and C#, paired with Angular and
-              TypeScript on the front end.
+              Full Stack .NET Developer with <strong>3.8 years of experience</strong> building enterprise web
+              applications using Angular, TypeScript, C#, ASP.NET Core, REST APIs, Entity Framework Core, and SQL
+              Server.
             </p>
             <p>
-              My day-to-day work involves designing REST APIs, integrating payment gateways like Stripe and Razorpay,
-              and optimizing SQL Server queries. I also build responsive single-page applications in Angular and write
-              data access layers using Entity Framework Core.
+              Experienced in frontend-backend integration, AI-assisted development, SQL Server database optimization,
+              and production deployments with Jenkins and IIS, plus payment gateway integrations (Stripe, Razorpay,
+              PayPal) and AI-powered applications. Delivered 10+ client projects with a focus on scalability,
+              reliability, and maintainable code.
             </p>
             <p>
-              Right now, I'm focused on backend architecture, clean code practices, and building reliable distributed
-              systems. I'm currently working at Multiicon and am open to freelance projects and contract opportunities.
+              Currently at <strong>Multiicon</strong> (Rajkot, India), architecting and delivering high-throughput
+              trading platforms, WebSocket real-time systems, licensing validation services, and enterprise
+              administrative platforms. Open to full-time roles and contract opportunities globally.
             </p>
           </div>
         </section>
 
         <!-- 2. SERVICES -->
-        <section class="sec" id="services">
-          <h2 class="sec-title">Services</h2>
+        <section class="sec" id="services" aria-labelledby="services-heading">
+          <h2 class="sec-title" id="services-heading">Services &amp; Specializations</h2>
 
           <div class="services-grid">
             <div class="service-card">
               <div>
                 <div class="service-title">Full-Stack Web Development</div>
                 <p class="service-desc">
-                  I build web apps with Angular on the front end and .NET Core on the back end. I'm comfortable starting
-                  from a blank repository or picking up an existing codebase.
+                  Building responsive, accessible web applications with Angular on the frontend and .NET Core / .NET 10
+                  on the backend. Proficient in Clean Architecture, reactive state, and seamless API integration.
                 </p>
               </div>
               <div class="chips">
                 <span class="chip">Angular</span>
-                <span class="chip">.NET Core</span>
+                <span class="chip">.NET 10</span>
                 <span class="chip">C#</span>
                 <span class="chip">TypeScript</span>
               </div>
@@ -2041,8 +2738,8 @@
               <div>
                 <div class="service-title">REST APIs &amp; Integrations</div>
                 <p class="service-desc">
-                  I design and build REST APIs and connect external services. I've integrated payment gateways like
-                  Stripe, Razorpay, and PayPal, as well as the WhatsApp Business API.
+                  Designing robust RESTful Web APIs, WebSocket real-time messaging, and third-party integrations. Proven
+                  implementation of Stripe, Razorpay, PayPal with idempotency locks, and WhatsApp Business API.
                 </p>
               </div>
               <div class="chips">
@@ -2055,10 +2752,10 @@
 
             <div class="service-card">
               <div>
-                <div class="service-title">Database Work &amp; Performance</div>
+                <div class="service-title">Database &amp; Query Optimization</div>
                 <p class="service-desc">
-                  I design relational schemas in SQL Server and write EF Core migrations. I also profile slow queries
-                  and add indexes when endpoints start lagging.
+                  Designing relational schemas in SQL Server, writing complex LINQ and EF Core migrations, indexing, and
+                  profiling execution plans in SSMS to resolve bottlenecks on high-traffic endpoints.
                 </p>
               </div>
               <div class="chips">
@@ -2071,257 +2768,326 @@
 
             <div class="service-card">
               <div>
-                <div class="service-title">Maintenance &amp; Upgrades</div>
+                <div class="service-title">DevOps &amp; AI Integration</div>
                 <p class="service-desc">
-                  I debug production issues, refactor legacy code, and upgrade older .NET projects to modern versions.
-                  I focus on keeping dependencies current and code readable.
+                  Setting up CI/CD pipelines via Jenkins, configuring IIS production environments, and integrating
+                  OpenAI &amp; Google AI APIs for conversational and automated enterprise features.
                 </p>
               </div>
               <div class="chips">
-                <span class="chip">Bug Fixes</span>
-                <span class="chip">Refactoring</span>
-                <span class="chip">Upgrades</span>
-                <span class="chip">Code Reviews</span>
+                <span class="chip">Jenkins</span>
+                <span class="chip">IIS</span>
+                <span class="chip">Google AI API</span>
+                <span class="chip">OpenAI API</span>
               </div>
             </div>
           </div>
         </section>
 
-        <!-- 3. WORK EXPERIENCE -->
-        <section class="sec" id="experience">
-          <h2 class="sec-title">Work Experience</h2>
+        <!-- 3. PROFESSIONAL EXPERIENCE -->
+        <section class="sec" id="experience" aria-labelledby="experience-heading">
+          <h2 class="sec-title" id="experience-heading">Professional Experience</h2>
 
-          <!-- Role 1 -->
-          <div class="exp current">
+          <!-- Role 1: Multiicon -->
+          <article class="exp current" aria-label="Software Developer at Multiicon">
             <div class="exp-top">
               <div>
-                <div class="exp-title">Software Developer</div>
+                <h3 class="exp-title">Software Developer (.NET)</h3>
                 <div class="exp-company"><a href="https://multiicon.in" target="_blank"
-                    rel="noopener noreferrer">Multiicon</a> · Rajkot, India</div>
+                    rel="noopener noreferrer">Multiicon</a> · Rajkot, Gujarat, India</div>
               </div>
               <div class="exp-period">Jun 2026 – Present</div>
             </div>
             <ul class="exp-list">
-              <li>Building Angular single-page features and dynamic UI components for client web applications.</li>
-              <li>Developing REST APIs with ASP.NET Core and EF Core, following clean architecture patterns.</li>
-              <li>Writing complex LINQ queries and optimizing SQL Server schema for performance.</li>
+              <li>Develop end-to-end full stack features using Angular, TypeScript, C#, ASP.NET Core Web API, .NET 10,
+                Entity Framework Core, and SQL Server for enterprise trading, content management, and administrative
+                platforms.</li>
+              <li>Build Angular single-page features and dynamic UI components that integrate with backend REST APIs for
+                administrative dashboards, wallet and transaction modules, and content management.</li>
+              <li>Design and implement RESTful APIs with ASP.NET Core and .NET 10 supporting trading workflows, wallet
+                systems, content management, and business applications.</li>
+              <li>Build backend services for real-time WebSocket communication, server health monitoring, application
+                licensing validation, and distributed system management.</li>
+              <li>Implement secure authentication, role-based authorization, audit logging, and administrative
+                configuration features.</li>
+              <li>Optimize SQL Server queries, stored procedures, and data-access logic to improve efficiency and
+                maintainability.</li>
+              <li>Support production deployments using Jenkins and IIS; troubleshoot deployment failures, API startup
+                errors, configuration issues, and server connectivity problems.</li>
             </ul>
-            <div class="chips">
-              <span class="chip">.NET Core</span>
-              <span class="chip">C#</span>
+            <div class="chips" aria-label="Technologies used at Multiicon">
               <span class="chip">Angular</span>
               <span class="chip">TypeScript</span>
+              <span class="chip">C#</span>
+              <span class="chip">.NET 10</span>
+              <span class="chip">ASP.NET Core Web API</span>
+              <span class="chip">Entity Framework Core</span>
               <span class="chip">SQL Server</span>
-              <span class="chip">EF Core</span>
-              <span class="chip">REST APIs</span>
+              <span class="chip">LINQ</span>
               <span class="chip">WebSocket</span>
+              <span class="chip">IIS</span>
+              <span class="chip">Jenkins</span>
+              <span class="chip">Git</span>
             </div>
-          </div>
+          </article>
 
-          <!-- Role 2 -->
-          <div class="exp">
+          <!-- Role 2: Niotechone -->
+          <article class="exp" aria-label=".NET Developer at Niotechone Software Solution">
             <div class="exp-top">
               <div>
-                <div class="exp-title">.NET Developer</div>
+                <h3 class="exp-title">.NET Developer</h3>
                 <div class="exp-company"><a href="https://niotechone.com" target="_blank"
-                    rel="noopener noreferrer">Niotechone Software Solution Pvt. Ltd.</a> · Rajkot, India</div>
+                    rel="noopener noreferrer">Niotechone Software Solution Pvt. Ltd.</a> · Rajkot, Gujarat, India</div>
               </div>
               <div class="exp-period">Jul 2025 – May 2026</div>
             </div>
             <ul class="exp-list">
-              <li>Built and consumed REST APIs with ASP.NET Core for enterprise client projects.</li>
-              <li>Optimized EF Core queries and SQL Server indexes to cut API response times on high-traffic endpoints.
+              <li>Developed and maintained RESTful APIs using ASP.NET Core, C#, and Entity Framework Core for enterprise
+                client projects.</li>
+              <li>Optimized EF Core queries, SQL Server indexes, and backend data operations on high-traffic endpoints.
               </li>
-              <li>Worked in an Agile team delivering full-stack features on weekly sprints.</li>
+              <li>Implemented reusable backend services and business logic; resolved defects and supported application
+                maintenance.</li>
+              <li>Collaborated with cross-functional developers in Agile sprints using Git.</li>
             </ul>
-            <div class="chips">
+            <div class="chips" aria-label="Technologies used at Niotechone">
               <span class="chip">C#</span>
               <span class="chip">ASP.NET Core</span>
-              <span class="chip">EF Core</span>
+              <span class="chip">Entity Framework Core</span>
               <span class="chip">SQL Server</span>
-              <span class="chip">REST API</span>
-              <span class="chip">JavaScript</span>
+              <span class="chip">REST APIs</span>
+              <span class="chip">Git</span>
               <span class="chip">Agile</span>
             </div>
-          </div>
+          </article>
 
-          <!-- Role 3 -->
-          <div class="exp">
+          <!-- Role 3: Infibrain -->
+          <article class="exp" aria-label=".NET Developer at Infibrain Technologies">
             <div class="exp-top">
               <div>
-                <div class="exp-title">.NET Developer</div>
+                <h3 class="exp-title">.NET Developer</h3>
                 <div class="exp-company"><a href="https://infibrain.com" target="_blank"
-                    rel="noopener noreferrer">Infibrain Technologies LLP</a> · Rajkot, India</div>
+                    rel="noopener noreferrer">Infibrain Technologies LLP</a> · Rajkot, Gujarat, India</div>
               </div>
               <div class="exp-period">Apr 2024 – Jul 2025</div>
             </div>
             <ul class="exp-list">
-              <li>Built client-facing web applications using ASP.NET Core MVC and SQL Server.</li>
-              <li>Integrated Razorpay, Stripe, and PayPal payment gateways with secure webhook handling.</li>
-              <li>Integrated WhatsApp Business API and email services for customer notifications.</li>
+              <li>Developed and delivered 8+ client-facing web applications using ASP.NET Core MVC and SQL Server.</li>
+              <li>Integrated Stripe, Razorpay, and PayPal payment gateways with secure webhook handling.</li>
+              <li>Implemented ChatGPT API integrations to add AI-powered conversational features to client applications.
+              </li>
+              <li>Integrated WhatsApp Business API, SMS, and email services into a unified customer communication
+                system.</li>
+              <li>Designed SQL Server schemas and optimized queries, indexes, and stored procedures for high-load
+                applications.</li>
             </ul>
-            <div class="chips">
+            <div class="chips" aria-label="Technologies used at Infibrain">
               <span class="chip">C#</span>
               <span class="chip">ASP.NET Core MVC</span>
-              <span class="chip">EF Core</span>
+              <span class="chip">Entity Framework Core</span>
               <span class="chip">SQL Server</span>
-              <span class="chip">Razorpay</span>
+              <span class="chip">LINQ</span>
+              <span class="chip">jQuery</span>
+              <span class="chip">ChatGPT API</span>
               <span class="chip">Stripe</span>
+              <span class="chip">Razorpay</span>
               <span class="chip">WhatsApp API</span>
             </div>
-          </div>
+          </article>
 
-          <!-- Role 4 -->
-          <div class="exp">
+          <!-- Role 4: Ashok Infotech -->
+          <article class="exp" aria-label="Jr. .NET Developer at Ashok Infotech">
             <div class="exp-top">
               <div>
-                <div class="exp-title">Jr. .NET Developer</div>
+                <h3 class="exp-title">Jr. .NET Developer</h3>
                 <div class="exp-company"><a href="https://ashokinfotech.in" target="_blank"
-                    rel="noopener noreferrer">Ashok Infotech</a> · Ahmedabad, India</div>
+                    rel="noopener noreferrer">Ashok Infotech</a> · Ahmedabad, Gujarat, India</div>
               </div>
               <div class="exp-period">Feb 2023 – Apr 2024</div>
             </div>
             <ul class="exp-list">
-              <li>Developed REST APIs and MVC modules with C# and .NET Core.</li>
-              <li>Built responsive UI components with HTML, CSS, JavaScript, and jQuery.</li>
+              <li>Built foundational expertise in C#, .NET Core, MVC architecture, and RESTful APIs on live production
+                projects.</li>
+              <li>Developed and maintained application features and backend integrations for web-based systems.</li>
+              <li>Built responsive UI components using HTML, CSS, JavaScript, and jQuery.</li>
             </ul>
-            <div class="chips">
+            <div class="chips" aria-label="Technologies used at Ashok Infotech">
               <span class="chip">C#</span>
               <span class="chip">.NET Core</span>
               <span class="chip">MVC</span>
-              <span class="chip">REST API</span>
+              <span class="chip">REST APIs</span>
               <span class="chip">JavaScript</span>
               <span class="chip">jQuery</span>
-              <span class="chip">HTML/CSS</span>
+              <span class="chip">HTML</span>
+              <span class="chip">CSS</span>
             </div>
-          </div>
+          </article>
         </section>
 
-        <!-- 4. PROJECTS -->
-        <section class="sec" id="projects">
-          <h2 class="sec-title">Projects</h2>
+        <!-- 4. SELECTED PROJECTS -->
+        <section class="sec" id="projects" aria-labelledby="projects-heading">
+          <h2 class="sec-title" id="projects-heading">Selected Projects</h2>
 
-          <!-- Project 1 -->
-          <div class="proj-card">
+          <!-- Project 1: Enterprise Trading -->
+          <article class="proj-card" aria-label="Enterprise Trading and Administration Platform">
             <div class="proj-top">
               <div class="proj-title-group">
-                <div class="proj-title">AI Chatbot Platform</div>
-                <span class="proj-type">Personal project</span>
+                <h3 class="proj-title">Enterprise Trading &amp; Administration Platform</h3>
+                <span class="proj-type">Professional Project</span>
+              </div>
+              <span class="proj-link">Enterprise</span>
+            </div>
+            <p class="proj-desc">
+              Comprehensive trading, administrative, and content management platform supporting live transactions,
+              wallet workflows, and real-time operations across distributed services.
+            </p>
+            <ul class="proj-bullets">
+              <li>Contributed to enterprise REST APIs covering trading workflows, administrative dashboards, and wallet
+                and transaction modules.</li>
+              <li>Developed licensing validation, real-time socket communication, and server monitoring features;
+                optimized SQL Server data access.</li>
+              <li>Supported production deployments and troubleshooting using Jenkins and IIS.</li>
+            </ul>
+            <div class="chips" aria-label="Technologies used">
+              <span class="chip">.NET 10</span>
+              <span class="chip">ASP.NET Core</span>
+              <span class="chip">EF Core</span>
+              <span class="chip">SQL Server</span>
+              <span class="chip">WebSocket</span>
+              <span class="chip">IIS</span>
+              <span class="chip">Jenkins</span>
+            </div>
+          </article>
+
+          <!-- Project 2: AI Chatbot -->
+          <article class="proj-card" aria-label="AI Chatbot Platform">
+            <div class="proj-top">
+              <div class="proj-title-group">
+                <h3 class="proj-title">AI Chatbot Platform</h3>
+                <span class="proj-type">Personal Project</span>
               </div>
               <a href="https://github.com/parthik-pankhaniya-7" target="_blank" rel="me noopener noreferrer"
                 class="proj-link" aria-label="View AI Chatbot Platform on GitHub">GitHub</a>
             </div>
             <p class="proj-desc">
-              A conversational AI app I built to explore integrating LLM APIs with a .NET Core backend. It stores chat
-              history in SQL Server and uses JWT for auth. The interesting part was handling streaming responses
-              without blocking the request thread.
+              A high-performance conversational AI application integrating Google AI APIs with an ASP.NET Core backend,
+              supporting streaming tokens, contextual persistence, and secure user sessions.
             </p>
             <ul class="proj-bullets">
-              <li>Built with ASP.NET Core, SQL Server, and the Google AI API.</li>
-              <li>Used CQRS to separate command handling from read queries.</li>
+              <li>Built an AI-powered chatbot with ASP.NET Core and Google AI APIs, with contextual conversations and
+                persistent chat history in SQL Server.</li>
+              <li>Applied CQRS to separate command and query operations, secured the API with JWT authentication, and
+                designed modular backend services.</li>
             </ul>
-            <div class="chips">
+            <div class="chips" aria-label="Technologies used">
               <span class="chip">ASP.NET Core</span>
+              <span class="chip">C#</span>
               <span class="chip">CQRS</span>
+              <span class="chip">Google AI API</span>
               <span class="chip">SQL Server</span>
               <span class="chip">JWT</span>
             </div>
-          </div>
+          </article>
 
-          <!-- Project 2 -->
-          <div class="proj-card">
+          <!-- Project 3: Payment & Notification Hub -->
+          <article class="proj-card" aria-label="Payment and Notification Integration Hub">
             <div class="proj-top">
               <div class="proj-title-group">
-                <div class="proj-title">Payment &amp; Notification Gateway Hub</div>
-                <span class="proj-type">Client project</span>
+                <h3 class="proj-title">Payment &amp; Notification Integration Hub</h3>
+                <span class="proj-type">Client Project</span>
               </div>
               <a href="https://github.com/parthik-pankhaniya-7" target="_blank" rel="me noopener noreferrer"
                 class="proj-link" aria-label="View Payment and Notification Hub on GitHub">GitHub</a>
             </div>
             <p class="proj-desc">
-              A payments and messaging integration layer I built for a client. It handles Razorpay, Stripe, and PayPal
-              webhooks with idempotency checks, plus WhatsApp and email notifications. The hard part was preventing
-              duplicate payment processing when providers retried webhooks.
+              A resilient multi-gateway payment processing and communication middleware designed to handle webhook
+              spikes, network retries, and customer notifications reliably.
             </p>
             <ul class="proj-bullets">
-              <li>Integrated Razorpay, Stripe, PayPal, and WhatsApp Business API.</li>
-              <li>Used SQL Server with stored procedures and indexes for transactional consistency.</li>
+              <li>Integrated Stripe, Razorpay, and PayPal with webhook processing, payment-status handling, and
+                idempotency checks to prevent duplicate processing on provider retries.</li>
+              <li>Added WhatsApp Business API and email notifications with secure communication between external
+                services and backend applications.</li>
             </ul>
-            <div class="chips">
+            <div class="chips" aria-label="Technologies used">
               <span class="chip">ASP.NET Core</span>
+              <span class="chip">C#</span>
+              <span class="chip">SQL Server</span>
               <span class="chip">Stripe</span>
               <span class="chip">Razorpay</span>
               <span class="chip">PayPal</span>
-              <span class="chip">WhatsApp API</span>
+              <span class="chip">Webhooks</span>
             </div>
-          </div>
+          </article>
 
-          <!-- Project 3 -->
-          <div class="proj-card">
+          <!-- Project 4: Clean Architecture Web API -->
+          <article class="proj-card" aria-label="Clean Architecture Web API Template">
             <div class="proj-top">
               <div class="proj-title-group">
-                <div class="proj-title">Clean Architecture Web API</div>
-                <span class="proj-type">Personal project</span>
+                <h3 class="proj-title">Clean Architecture Web API Template</h3>
+                <span class="proj-type">Personal Project / Open Source</span>
               </div>
               <a href="https://github.com/parthik-pankhaniya-7" target="_blank" rel="me noopener noreferrer"
                 class="proj-link" aria-label="View Clean Architecture Web API on GitHub">GitHub</a>
             </div>
             <p class="proj-desc">
-              A starter template I built to have a clean baseline for new .NET projects. It uses Clean Architecture with
-              the repository pattern, Unit of Work, and Hangfire for background jobs. Mostly a learning exercise that I
-              reuse in new work.
+              Production-ready enterprise solution template implementing Clean Architecture, CQRS, repository pattern,
+              Dapper for high-speed read queries, and Hangfire for background job orchestration.
             </p>
             <ul class="proj-bullets">
-              <li>Built with ASP.NET Core, EF Core, Dapper, and Hangfire.</li>
-              <li>Structured as Clean Architecture with separated domain, application, and infrastructure layers.</li>
+              <li>Structured with strict separation of Domain, Application, Infrastructure, and API layers.</li>
+              <li>Integrated EF Core for transactional writes, Dapper for read-side queries, and Hangfire for scheduled
+                tasks.</li>
             </ul>
-            <div class="chips">
-              <span class="chip">.NET 8</span>
+            <div class="chips" aria-label="Technologies used">
+              <span class="chip">.NET 8/10</span>
               <span class="chip">C#</span>
               <span class="chip">Clean Architecture</span>
               <span class="chip">EF Core</span>
               <span class="chip">Dapper</span>
               <span class="chip">Hangfire</span>
             </div>
-          </div>
+          </article>
         </section>
 
-        <!-- 5. CODE SHOWCASE (2 REALISTIC TABS) -->
-        <section class="sec" id="code">
-          <h2 class="sec-title">Code Showcase</h2>
+        <!-- 5. CODE SHOWCASE -->
+        <section class="sec" id="code" aria-labelledby="code-heading">
+          <h2 class="sec-title" id="code-heading">Code Showcase</h2>
 
           <div class="code-window">
             <div class="code-tabs" role="tablist">
               <button type="button" class="code-tab active" id="tab-btn-cs" onclick="switchTab('cs')" role="tab"
                 aria-selected="true" aria-controls="tab-content-cs">
-                OrdersController.cs
+                OrdersController.cs (.NET 10)
               </button>
               <button type="button" class="code-tab" id="tab-btn-ts" onclick="switchTab('ts')" role="tab"
                 aria-selected="false" aria-controls="tab-content-ts">
-                analytics.service.ts
+                analytics.service.ts (Angular)
               </button>
             </div>
 
             <!-- Tab 1: C# Controller -->
-            <pre class="code-pre-container" id="tab-content-cs" role="tabpanel" aria-labelledby="tab-btn-cs"><code><span style="color:#717B8C;">// OrdersController.cs — ASP.NET Core Web API</span>
+            <pre class="code-pre-container" id="tab-content-cs" role="tabpanel" aria-labelledby="tab-btn-cs"><code><span style="color:#717B8C;">// OrdersController.cs — ASP.NET Core Web API (.NET 10)</span>
 <span style="color:#C6FF33;">[Authorize]</span>
 <span style="color:#C6FF33;">[ApiController]</span>
 <span style="color:#C6FF33;">[Route(<span style="color:#E2E8F0;">"api/[controller]"</span>)]</span>
 <span style="color:#F43F5E;">public class</span> <span style="color:#38BDF8;">OrdersController</span> : <span style="color:#38BDF8;">ControllerBase</span>
 {
-    <span style="color:#F43F5E;">private readonly</span> <span style="color:#38BDF8;">IOrderService</span> _orderService;
+    <span style="color:#F43F5E;">private readonly</span> <span style="color:#38BDF8;">IMediator</span> _mediator;
+    <span style="color:#F43F5E;">private readonly</span> <span style="color:#38BDF8;">ILogger&lt;OrdersController&gt;</span> _logger;
 
-    <span style="color:#F43F5E;">public</span> <span style="color:#38BDF8;">OrdersController</span>(<span style="color:#38BDF8;">IOrderService</span> orderService)
+    <span style="color:#F43F5E;">public</span> <span style="color:#38BDF8;">OrdersController</span>(<span style="color:#38BDF8;">IMediator</span> mediator, <span style="color:#38BDF8;">ILogger&lt;OrdersController&gt;</span> logger)
     {
-        _orderService = orderService;
+        _mediator = mediator;
+        _logger = logger;
     }
 
-    <span style="color:#717B8C;">// TODO: add pagination parameters before production deployment</span>
     <span style="color:#C6FF33;">[HttpGet]</span>
-    <span style="color:#F43F5E;">public async</span> <span style="color:#38BDF8;">Task</span>&lt;<span style="color:#38BDF8;">IActionResult</span>&gt; <span style="color:#38BDF8;">GetRecentOrders</span>([<span style="color:#38BDF8;">FromQuery</span>] <span style="color:#F43F5E;">int</span> limit = 20)
+    <span style="color:#F43F5E;">public async</span> <span style="color:#38BDF8;">Task</span>&lt;<span style="color:#38BDF8;">IActionResult</span>&gt; <span style="color:#38BDF8;">GetRecentOrders</span>([<span style="color:#38BDF8;">FromQuery</span>] <span style="color:#F43F5E;">int</span> page = 1, [<span style="color:#38BDF8;">FromQuery</span>] <span style="color:#F43F5E;">int</span> limit = 20)
     {
-        <span style="color:#F43F5E;">var</span> orders = <span style="color:#F43F5E;">await</span> _orderService.<span style="color:#38BDF8;">GetRecentAsync</span>(limit);
-        <span style="color:#F43F5E;">return</span> <span style="color:#38BDF8;">Ok</span>(orders);
+        <span style="color:#F43F5E;">var</span> query = <span style="color:#F43F5E;">new</span> <span style="color:#38BDF8;">GetRecentOrdersQuery</span>(page, limit);
+        <span style="color:#F43F5E;">var</span> result = <span style="color:#F43F5E;">await</span> _mediator.<span style="color:#38BDF8;">Send</span>(query);
+        <span style="color:#F43F5E;">return</span> <span style="color:#38BDF8;">Ok</span>(result);
     }
 }</code></pre>
 
@@ -2333,9 +3099,9 @@
   <span style="color:#F43F5E;">private readonly</span> http = <span style="color:#38BDF8;">inject</span>(<span style="color:#38BDF8;">HttpClient</span>);
   <span style="color:#F43F5E;">private readonly</span> apiUrl = <span style="color:#E2E8F0;">'/api/analytics'</span>;
 
-  <span style="color:#717B8C;">// TODO: add retry logic for intermittent connection drops</span>
   <span style="color:#38BDF8;">getDashboardSummary</span>(): <span style="color:#38BDF8;">Observable</span>&lt;<span style="color:#38BDF8;">DashboardSummary</span>&gt; {
     <span style="color:#F43F5E;">return this</span>.http.<span style="color:#38BDF8;">get</span>&lt;<span style="color:#38BDF8;">DashboardSummary</span>&gt;(<span style="color:#E2E8F0;">`${this.apiUrl}/summary`</span>).<span style="color:#38BDF8;">pipe</span>(
+      <span style="color:#38BDF8;">retry</span>({ count: 2, delay: 1000 }),
       <span style="color:#38BDF8;">catchError</span>(err =&gt; {
         console.<span style="color:#38BDF8;">error</span>(<span style="color:#E2E8F0;">'Failed to fetch dashboard metrics'</span>, err);
         <span style="color:#F43F5E;">return</span> <span style="color:#38BDF8;">throwError</span>(() =&gt; err);
@@ -2346,9 +3112,9 @@
           </div>
         </section>
 
-        <!-- 6. FAQ (3 USEFUL QUESTIONS ONLY) -->
-        <section class="sec" id="faq">
-          <h2 class="sec-title">Frequently Asked Questions</h2>
+        <!-- 6. FAQ -->
+        <section class="sec" id="faq" aria-labelledby="faq-heading">
+          <h2 class="sec-title" id="faq-heading">Frequently Asked Questions</h2>
 
           <div class="faq-list">
             <div class="faq-item">
@@ -2358,7 +3124,8 @@
               </button>
               <div class="faq-answer">
                 Small integrations or bug fixes usually take 1 to 2 weeks. Full web applications or major backend builds
-                typically take 4 to 8 weeks depending on scope. I can join existing teams or work as a solo developer.
+                typically take 4 to 8 weeks depending on scope. I can join existing engineering teams or deliver as a
+                solo full stack engineer.
               </div>
             </div>
 
@@ -2439,17 +3206,17 @@
         </section>
 
         <!-- 7. CONTACT -->
-        <section class="sec" id="contact">
-          <h2 class="sec-title">Contact</h2>
+        <section class="sec" id="contact" aria-labelledby="contact-heading">
+          <h2 class="sec-title" id="contact-heading">Contact &amp; Hire</h2>
 
           <div class="contact-sec">
             <p class="contact-intro">
               Reach out via <a
-                href="mailto:parthikpk0001@gmail.com?subject=Project%20Inquiry%20via%20Portfolio&body=Hi%20Parthik%2C%0A%0AI%20came%20across%20your%20portfolio%20and%20I%27m%20interested%20in%20discussing%20a%20potential%20project.%0A%0A-%20Project%20Type%2FRole%3A%20%0A-%20Expected%20Timeline%3A%20%0A-%20Budget%20Range%3A%20%0A%0ALet%20me%20know%20when%20you%20might%20be%20available%20for%20a%20brief%20call.%0A%0AThanks%2C"
+                href="mailto:parthikpk0001@gmail.com?subject=Project%20Inquiry%20via%20Portfolio&body=Hi%20Parthik%2C%0A%0AI%20came%20across%20your%20resume%20and%20portfolio%20and%20would%20like%20to%20connect."
                 style="color:var(--lime);text-decoration:underline;">email</a> or <a
-                href="https://wa.me/918780506484?text=Hi%20Parthik%2C%0A%0AI%20came%20across%20your%20portfolio%20and%20I%27m%20interested%20in%20discussing%20a%20potential%20project%20or%20opportunity%20with%20you.%20Are%20you%20available%20for%20a%20brief%20chat%3F"
+                href="https://wa.me/918780506484?text=Hi%20Parthik%2C%0A%0AI%20came%20across%20your%20resume%20and%20portfolio.%20Are%20you%20available%20for%20a%20brief%20chat%3F"
                 target="_blank" rel="noopener noreferrer"
-                style="color:var(--lime);text-decoration:underline;">WhatsApp</a>. I usually reply within a day.
+                style="color:var(--lime);text-decoration:underline;">WhatsApp</a>. I usually reply within a few hours.
             </p>
 
             <div class="contact-grid">
@@ -2457,7 +3224,7 @@
                 <span class="contact-card-label">Email</span>
                 <span class="contact-card-value">
                   <a
-                    href="mailto:parthikpk0001@gmail.com?subject=Project%20Inquiry%20via%20Portfolio&body=Hi%20Parthik%2C%0A%0AI%20came%20across%20your%20portfolio%20and%20I%27m%20interested%20in%20discussing%20a%20potential%20project.%0A%0A-%20Project%20Type%2FRole%3A%20%0A-%20Expected%20Timeline%3A%20%0A-%20Budget%20Range%3A%20%0A%0ALet%20me%20know%20when%20you%20might%20be%20available%20for%20a%20brief%20call.%0A%0AThanks%2C">parthikpk0001@gmail.com</a>
+                    href="mailto:parthikpk0001@gmail.com?subject=Project%20Inquiry%20via%20Portfolio&body=Hi%20Parthik%2C%0A%0AI%20came%20across%20your%20resume%20and%20portfolio%20and%20would%20like%20to%20connect.">parthikpk0001@gmail.com</a>
                 </span>
               </div>
 
@@ -2486,16 +3253,17 @@
             </div>
 
             <div class="btn-row" style="margin-top:0;">
-              <a href="mailto:parthikpk0001@gmail.com?subject=Project%20Inquiry%20via%20Portfolio&body=Hi%20Parthik%2C%0A%0AI%20came%20across%20your%20portfolio%20and%20I%27m%20interested%20in%20discussing%20a%20potential%20project.%0A%0A-%20Project%20Type%2FRole%3A%20%0A-%20Expected%20Timeline%3A%20%0A-%20Budget%20Range%3A%20%0A%0ALet%20me%20know%20when%20you%20might%20be%20available%20for%20a%20brief%20call.%0A%0AThanks%2C"
-                class="btn primary">
+              <a href="Parthik_Pankhaniya_FullStack_DotNet_Resume.pdf"
+                download="Parthik_Pankhaniya_FullStack_DotNet_Resume.pdf" class="btn primary">
+                Download Resume (PDF)
+              </a>
+              <a href="mailto:parthikpk0001@gmail.com?subject=Project%20Inquiry%20via%20Portfolio&body=Hi%20Parthik%2C%0A%0AI%20came%20across%20your%20resume%20and%20portfolio%20and%20would%20like%20to%20connect."
+                class="btn outline">
                 Email me
               </a>
-              <a href="https://wa.me/918780506484?text=Hi%20Parthik%2C%0A%0AI%20came%20across%20your%20portfolio%20and%20I%27m%20interested%20in%20discussing%20a%20potential%20project%20or%20opportunity%20with%20you.%20Are%20you%20available%20for%20a%20brief%20chat%3F"
+              <a href="https://wa.me/918780506484?text=Hi%20Parthik%2C%0A%0AI%20came%20across%20your%20resume%20and%20portfolio.%20Are%20you%20available%20for%20a%20brief%20chat%3F"
                 target="_blank" rel="noopener noreferrer" class="btn outline">
                 WhatsApp
-              </a>
-              <a href="tel:+918780506484" class="btn outline">
-                Call me
               </a>
             </div>
           </div>
@@ -2506,63 +3274,135 @@
       <!-- Sidebar Column -->
       <aside class="side" aria-label="Skills, Education, and Certifications">
 
-        <!-- Skills: 3 Honest Tiers -->
-        <section class="sec" id="skills">
-          <h2 class="sec-title">Technical Skills</h2>
+        <!-- TECHNICAL SKILLS: Exact 9 Categories from Latest Resume -->
+        <section class="sec" id="skills" aria-labelledby="skills-heading">
+          <h2 class="sec-title" id="skills-heading">Technical Skills</h2>
 
+          <!-- 1. Languages -->
           <div class="skill-tier">
-            <div class="skill-tier-title">Strong (Day-to-day)</div>
+            <div class="skill-tier-title">Languages</div>
             <div class="skill-tags">
               <span class="skill-tag strong">C#</span>
-              <span class="skill-tag strong">.NET Core</span>
-              <span class="skill-tag strong">ASP.NET Core</span>
-              <span class="skill-tag strong">Entity Framework Core</span>
-              <span class="skill-tag strong">SQL Server</span>
+              <span class="skill-tag strong">TypeScript</span>
+              <span class="skill-tag">JavaScript</span>
+              <span class="skill-tag strong">SQL</span>
+              <span class="skill-tag">HTML5</span>
+              <span class="skill-tag">CSS3</span>
+            </div>
+          </div>
+
+          <!-- 2. Frontend -->
+          <div class="skill-tier">
+            <div class="skill-tier-title">Frontend</div>
+            <div class="skill-tags">
               <span class="skill-tag strong">Angular</span>
               <span class="skill-tag strong">TypeScript</span>
-            </div>
-          </div>
-
-          <div class="skill-tier">
-            <div class="skill-tier-title">Familiar (Real Projects)</div>
-            <div class="skill-tags">
-              <span class="skill-tag">RESTful API design</span>
-              <span class="skill-tag">LINQ</span>
-              <span class="skill-tag">JWT Authentication</span>
-              <span class="skill-tag">Razorpay API</span>
-              <span class="skill-tag">Stripe API</span>
               <span class="skill-tag">JavaScript</span>
-              <span class="skill-tag">HTML5 / CSS3</span>
+              <span class="skill-tag">Single-Page Applications</span>
+              <span class="skill-tag">Responsive UI</span>
+              <span class="skill-tag">jQuery</span>
+              <span class="skill-tag">HTML</span>
+              <span class="skill-tag">CSS</span>
             </div>
           </div>
 
+          <!-- 3. Backend -->
           <div class="skill-tier">
-            <div class="skill-tier-title">Working Knowledge</div>
+            <div class="skill-tier-title">Backend</div>
             <div class="skill-tags">
+              <span class="skill-tag strong">ASP.NET Core</span>
+              <span class="skill-tag strong">.NET 10</span>
+              <span class="skill-tag">.NET 8/9</span>
+              <span class="skill-tag">ASP.NET MVC</span>
+              <span class="skill-tag strong">RESTful Web APIs</span>
+              <span class="skill-tag strong">Entity Framework Core</span>
+              <span class="skill-tag strong">LINQ</span>
               <span class="skill-tag">Dapper</span>
-              <span class="skill-tag">PayPal SDK</span>
-              <span class="skill-tag">WhatsApp Business API</span>
-              <span class="skill-tag">ChatGPT / OpenAI API</span>
-              <span class="skill-tag">Google AI APIs</span>
+              <span class="skill-tag">Hangfire</span>
             </div>
           </div>
 
+          <!-- 4. Databases -->
           <div class="skill-tier">
-            <div class="skill-tier-title">Tools</div>
+            <div class="skill-tier-title">Databases</div>
             <div class="skill-tags">
-              <span class="skill-tag">Visual Studio</span>
-              <span class="skill-tag">VS Code</span>
-              <span class="skill-tag">Git</span>
-              <span class="skill-tag">GitHub</span>
+              <span class="skill-tag strong">Microsoft SQL Server</span>
+              <span class="skill-tag strong">Stored Procedures</span>
+              <span class="skill-tag strong">Query Optimization</span>
+              <span class="skill-tag">Indexing</span>
+            </div>
+          </div>
+
+          <!-- 5. Architecture & Security -->
+          <div class="skill-tier">
+            <div class="skill-tier-title">Architecture &amp; Security</div>
+            <div class="skill-tags">
+              <span class="skill-tag strong">Clean Architecture</span>
+              <span class="skill-tag strong">CQRS</span>
+              <span class="skill-tag">Repository Pattern</span>
+              <span class="skill-tag">Dependency Injection</span>
+              <span class="skill-tag strong">JWT Authentication</span>
+              <span class="skill-tag">Role-Based Authorization</span>
+              <span class="skill-tag">Google OAuth</span>
+            </div>
+          </div>
+
+          <!-- 6. Integrations -->
+          <div class="skill-tier">
+            <div class="skill-tier-title">Integrations</div>
+            <div class="skill-tags">
+              <span class="skill-tag strong">Stripe</span>
+              <span class="skill-tag strong">Razorpay</span>
+              <span class="skill-tag">PayPal</span>
+              <span class="skill-tag">WhatsApp Business API</span>
+              <span class="skill-tag strong">OpenAI API</span>
+              <span class="skill-tag strong">Google AI API</span>
+              <span class="skill-tag">Webhooks</span>
+            </div>
+          </div>
+
+          <!-- 7. Tools & Deployment -->
+          <div class="skill-tier">
+            <div class="skill-tier-title">Tools &amp; Deployment</div>
+            <div class="skill-tags">
+              <span class="skill-tag strong">Visual Studio</span>
+              <span class="skill-tag strong">Git</span>
+              <span class="skill-tag strong">GitHub</span>
               <span class="skill-tag">Postman</span>
-              <span class="skill-tag">SSMS</span>
+              <span class="skill-tag strong">SSMS</span>
+              <span class="skill-tag">Swagger</span>
+              <span class="skill-tag strong">IIS</span>
+              <span class="skill-tag strong">Jenkins</span>
+            </div>
+          </div>
+
+          <!-- 8. AI-Powered Development Tools -->
+          <div class="skill-tier">
+            <div class="skill-tier-title">AI-Powered Development Tools</div>
+            <div class="skill-tags">
+              <span class="skill-tag strong">Claude Code</span>
+              <span class="skill-tag strong">ChatGPT Codex</span>
+              <span class="skill-tag strong">Google Gemini</span>
+              <span class="skill-tag strong">GitHub Copilot</span>
+            </div>
+          </div>
+
+          <!-- 9. Additional Experience -->
+          <div class="skill-tier">
+            <div class="skill-tier-title">Additional Experience</div>
+            <div class="skill-tags">
+              <span class="skill-tag">WebSocket Communication</span>
+              <span class="skill-tag">Application Licensing</span>
+              <span class="skill-tag">Audit Logging</span>
+              <span class="skill-tag">Serilog Logging</span>
+              <span class="skill-tag">Production Troubleshooting</span>
             </div>
           </div>
         </section>
 
-        <!-- Education -->
-        <section class="sec" id="education">
-          <h2 class="sec-title">Education</h2>
+        <!-- EDUCATION -->
+        <section class="sec" id="education" aria-labelledby="education-heading">
+          <h2 class="sec-title" id="education-heading">Education</h2>
 
           <div class="edu-item">
             <div class="edu-degree">B.Tech — Information Technology</div>
@@ -2577,9 +3417,9 @@
           </div>
         </section>
 
-        <!-- Certifications -->
-        <section class="sec" id="certifications">
-          <h2 class="sec-title">Certifications</h2>
+        <!-- CERTIFICATIONS -->
+        <section class="sec" id="certifications" aria-labelledby="certifications-heading">
+          <h2 class="sec-title" id="certifications-heading">Certifications</h2>
 
           <div class="cert-list">
             <div class="cert-card">
@@ -2587,11 +3427,11 @@
               <div class="cert-card-meta">Google · Mar 2024</div>
             </div>
             <div class="cert-card">
-              <div class="cert-card-title">Large Language Models</div>
+              <div class="cert-card-title">Introduction to Large Language Models</div>
               <div class="cert-card-meta">Google · Mar 2024</div>
             </div>
             <div class="cert-card">
-              <div class="cert-card-title">Responsible AI</div>
+              <div class="cert-card-title">Introduction to Responsible AI</div>
               <div class="cert-card-meta">Google · Mar 2024</div>
             </div>
           </div>
@@ -2604,16 +3444,15 @@
     <!-- Footer -->
     <footer class="footer">
       <div class="footer-left">
-        <div>© <span id="copyright-year">2026</span> Parthik Pankhaniya · parthikpankhaniya.com</div>
+        <div>© <span id="copyright-year">2026</span> Parthik Pankhaniya · parthik-portfolio.web.app</div>
       </div>
       <div class="footer-nav">
-        <a href="#services">Services</a> ·
+        <a href="#about">Summary</a> ·
         <a href="#experience">Experience</a> ·
-        <a href="#projects">Projects</a> ·
-        <a href="#code">Code</a> ·
         <a href="#skills">Skills</a> ·
+        <a href="#projects">Projects</a> ·
         <a href="#education">Education</a> ·
-        <a href="#faq">FAQ</a> ·
+        <a href="#certifications">Certifications</a> ·
         <a href="#contact">Contact</a>
       </div>
     </footer>
@@ -2712,7 +3551,6 @@
         els[i].textContent = yearsDisplay;
       }
 
-
       // Update meta tags for SEO/social sharing (DOM only)
       document.querySelectorAll('meta[property="og:description"], meta[name="twitter:description"], meta[name="description"]').forEach(function (meta) {
         if (meta.content) {
@@ -2737,8 +3575,6 @@
       if (yearEl) {
         yearEl.textContent = now.getFullYear();
       }
-
-      console.log('[exp-years] Calculated:', yearsDisplay, '| Elements found:', els.length);
     })();
 
     // Stat count-up animation on scroll
@@ -2830,7 +3666,7 @@
       cards.forEach(function (c) { observer.observe(c); });
     })();
 
-    // Experience entries fade in (no translate)
+    // Experience entries fade in
     (function () {
       var exps = document.querySelectorAll('.exp');
       if (!exps.length) return;
@@ -2847,6 +3683,341 @@
         });
       }, { threshold: 0.15, rootMargin: '0px 0px -40px 0px' });
       exps.forEach(function (e) { observer.observe(e); });
+    })();
+  </script>
+
+
+  <!-- Three.js & GSAP for GPU-Accelerated 3D Particles & Liquid Glass Interactivity -->
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/three.js/r128/three.min.js"></script>
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/gsap.min.js"></script>
+
+  <script>
+    // ─── 3D SCROLL-DRIVEN PARTICLE SYSTEM (Crisp Pinpoints & 5 Distinct Shapes - Image 2) ───
+    (function () {
+      if (window.matchMedia('(prefers-reduced-motion: reduce)').matches) {
+        return;
+      }
+
+      function isWebGLAvailable() {
+        try {
+          var canvas = document.createElement('canvas');
+          return !!(window.WebGLRenderingContext && (canvas.getContext('webgl2') || canvas.getContext('webgl') || canvas.getContext('experimental-webgl')));
+        } catch (e) {
+          return false;
+        }
+      }
+
+      if (!isWebGLAvailable() || typeof THREE === 'undefined') return;
+
+      var canvas = document.getElementById('webgl-canvas');
+      if (!canvas) return;
+
+      var scene = new THREE.Scene();
+      var camera = new THREE.PerspectiveCamera(50, window.innerWidth / window.innerHeight, 0.1, 1000);
+      camera.position.z = 30;
+
+      var renderer = new THREE.WebGLRenderer({
+        canvas: canvas,
+        alpha: true,
+        antialias: true,
+        powerPreference: 'high-performance'
+      });
+      renderer.setSize(window.innerWidth, window.innerHeight);
+      renderer.setPixelRatio(Math.min(window.devicePixelRatio, 2));
+
+      // Pure anti-aliased pinpoint star dot texture (matching Image 2)
+      function createSharpDotTexture() {
+        var c = document.createElement('canvas');
+        c.width = 32;
+        c.height = 32;
+        var ctx = c.getContext('2d');
+        var grad = ctx.createRadialGradient(16, 16, 0, 16, 16, 16);
+        grad.addColorStop(0, 'rgba(255, 255, 255, 1.0)');
+        grad.addColorStop(0.32, 'rgba(255, 255, 255, 0.95)');
+        grad.addColorStop(0.68, 'rgba(255, 255, 255, 0.40)');
+        grad.addColorStop(1, 'rgba(255, 255, 255, 0.0)');
+        ctx.fillStyle = grad;
+        ctx.beginPath();
+        ctx.arc(16, 16, 16, 0, Math.PI * 2);
+        ctx.fill();
+        var tex = new THREE.CanvasTexture(c);
+        tex.needsUpdate = true;
+        return tex;
+      }
+
+      var isMobile = window.innerWidth < 768;
+      // High star density: 11,500 desktop / 6,000 mobile
+      var particleCount = isMobile ? 6000 : 11500;
+
+      // Color Palette directly sampled from Image 2:
+      // Cobalt Electric Blue, Neon Cyan, Chartreuse Lime, and White Sparks
+      var colBlue = new THREE.Color(0.08, 0.28, 0.96);   // Deep electric blue
+      var colCyan = new THREE.Color(0.00, 0.94, 1.00);   // Neon cyan
+      var colLime = new THREE.Color(0.65, 1.00, 0.02);   // Brilliant chartreuse lime
+      var colWhite = new THREE.Color(0.98, 1.00, 1.00);  // Diamond white star
+
+      // 5 Distinct Geometric Patterns:
+      // 0: Saturn Ringed Planet with Tilted Accretion Ring (Image 2)
+      // 1: Quantum Double Helix (DNA Strands)
+      // 2: Undulating Cyber Grid (Horizon Wave)
+      // 3: Torus Knot (Celtic 3D Loop)
+      // 4: Galactic 4-Arm Spiral Vortex
+      var shapes = [];
+      for (var s = 0; s < 5; s++) {
+        shapes.push(new Float32Array(particleCount * 3));
+      }
+
+      var colors = new Float32Array(particleCount * 3);
+
+      // ─── SHAPE 0: RINGED PLANET (Saturn System - Image 2) ───
+      var sphereCount = Math.floor(particleCount * 0.48);
+      var ringCount = Math.floor(particleCount * 0.44);
+      var dustCount = particleCount - sphereCount - ringCount;
+
+      // Accretion ring tilt matching Image 2 (slanted from bottom-left to top-right)
+      var tiltX = -24.0 * (Math.PI / 180.0);
+      var tiltZ = 22.0 * (Math.PI / 180.0);
+      var cosTx = Math.cos(tiltX), sinTx = Math.sin(tiltX);
+      var cosTz = Math.cos(tiltZ), sinTz = Math.sin(tiltZ);
+
+      // Fibonacci golden spiral constant for uniform spherical particle distribution
+      var goldenRatio = (1.0 + Math.sqrt(5.0)) / 2.0;
+
+      // Position the planet harmoniously in the viewport
+      var planetOffsetX = isMobile ? 0 : 4.2;
+      var planetOffsetY = isMobile ? 2.5 : 0.8;
+
+      for (var i = 0; i < particleCount; i++) {
+        var i3 = i * 3;
+        var u = i / particleCount;
+
+        // Color distribution sampled from Image 2
+        var cChoice = Math.random();
+        var pCol;
+        if (i < sphereCount) {
+          // Planet sphere: 60% Electric Blue, 26% Neon Cyan, 10% Chartreuse Lime, 4% Diamond White
+          pCol = cChoice < 0.60 ? colBlue : (cChoice < 0.86 ? colCyan : (cChoice < 0.96 ? colLime : colWhite));
+        } else if (i < sphereCount + ringCount) {
+          // Accretion Ring: 48% Chartreuse Lime, 38% Neon Cyan, 10% Diamond White, 4% Electric Blue
+          pCol = cChoice < 0.48 ? colLime : (cChoice < 0.86 ? colCyan : (cChoice < 0.96 ? colWhite : colBlue));
+        } else {
+          // Cosmic Dust: Subtle starry field
+          pCol = cChoice < 0.65 ? colBlue : (cChoice < 0.90 ? colCyan : colWhite);
+        }
+
+        colors[i3] = pCol.r;
+        colors[i3 + 1] = pCol.g;
+        colors[i3 + 2] = pCol.b;
+
+        // ── 0. Ringed Planet (Saturn System - Image 2) ──
+        if (i < sphereCount) {
+          // Fibonacci uniform distribution on sphere
+          var phi0 = Math.acos(1.0 - 2.0 * (i + 0.5) / sphereCount);
+          var theta0 = 2.0 * Math.PI * i / goldenRatio;
+          // Radius with subtle 3D depth layer
+          var r0 = 8.5 + (Math.random() - 0.5) * 0.45;
+          shapes[0][i3] = planetOffsetX + r0 * Math.sin(phi0) * Math.cos(theta0);
+          shapes[0][i3 + 1] = planetOffsetY + r0 * Math.sin(phi0) * Math.sin(theta0);
+          shapes[0][i3 + 2] = r0 * Math.cos(phi0);
+        } else if (i < sphereCount + ringCount) {
+          // Accretion Ring with Cassini Division
+          var ringIdx = i - sphereCount;
+          var angle0 = (ringIdx / ringCount) * Math.PI * 2.0 * 17.0;
+          var rDist = Math.random();
+          // Inner Band (11.0 to 14.8), Cassini Gap (14.8 to 15.6), Outer Band (15.6 to 19.8)
+          var rRing = (rDist < 0.58) ? (11.2 + rDist * 6.2) : (15.6 + (rDist - 0.58) * 9.8);
+          var rx = rRing * Math.cos(angle0);
+          var ry = (Math.random() - 0.5) * 0.32;
+          var rz = rRing * Math.sin(angle0);
+
+          // Apply 3D rotation matrix for realistic planetary tilt
+          var y1 = ry * cosTx - rz * sinTx;
+          var z1 = ry * sinTx + rz * cosTx;
+          var x2 = rx * cosTz - y1 * sinTz;
+          var y2 = rx * sinTz + y1 * cosTz;
+
+          shapes[0][i3] = planetOffsetX + x2;
+          shapes[0][i3 + 1] = planetOffsetY + y2;
+          shapes[0][i3 + 2] = z1;
+        } else {
+          // Distant star field
+          shapes[0][i3] = (Math.random() - 0.5) * 80.0;
+          shapes[0][i3 + 1] = (Math.random() - 0.5) * 60.0;
+          shapes[0][i3 + 2] = (Math.random() - 0.5) * 45.0;
+        }
+
+        // ── 1. Double Helix (DNA Strands) ──
+        var t1 = (u - 0.5) * 42.0;
+        var strand = (i % 2 === 0) ? 0 : Math.PI;
+        var isRung = (i % 7 === 0);
+        var helixR = 7.2;
+        if (isRung) {
+          var rungFactor = (Math.random() - 0.5) * 2.0;
+          shapes[1][i3] = t1 * 0.95;
+          shapes[1][i3 + 1] = Math.sin(t1 * 0.32) * helixR * rungFactor;
+          shapes[1][i3 + 2] = Math.cos(t1 * 0.32) * helixR * rungFactor;
+        } else {
+          shapes[1][i3] = t1 * 0.95 + (Math.random() - 0.5) * 0.35;
+          shapes[1][i3 + 1] = Math.sin(t1 * 0.32 + strand) * helixR + (Math.random() - 0.5) * 0.35;
+          shapes[1][i3 + 2] = Math.cos(t1 * 0.32 + strand) * helixR + (Math.random() - 0.5) * 0.35;
+        }
+
+        // ── 2. Undulating Cyber Wave Grid ──
+        var cols = 110;
+        var gridX = ((i % cols) / cols - 0.5) * 56.0;
+        var gridZ = (Math.floor(i / cols) / (particleCount / cols) - 0.5) * 52.0;
+        var waveY = Math.sin(gridX * 0.22) * 3.2 + Math.cos(gridZ * 0.22) * 3.2;
+        shapes[2][i3] = gridX + (Math.random() - 0.5) * 0.3;
+        shapes[2][i3 + 1] = -7.5 + waveY + (Math.random() - 0.5) * 0.3;
+        shapes[2][i3 + 2] = gridZ;
+
+        // ── 3. Torus Knot (p=2, q=3) ──
+        var phiKnot = u * Math.PI * 2.0 * 2.0;
+        var rKnot = 9.2 + 3.8 * Math.cos(3.0 * phiKnot);
+        shapes[3][i3] = rKnot * Math.cos(2.0 * phiKnot) + (Math.random() - 0.5) * 0.5;
+        shapes[3][i3 + 1] = (rKnot * Math.sin(2.0 * phiKnot) * 0.8) + (Math.random() - 0.5) * 0.5;
+        shapes[3][i3 + 2] = (4.6 * Math.sin(3.0 * phiKnot)) + (Math.random() - 0.5) * 0.5;
+
+        // ── 4. Galactic Spiral Vortex (Milky Way) ──
+        var arm = i % 4;
+        var rGal = Math.sqrt(u) * 23.5;
+        var angleGal = u * Math.PI * 7.2 + arm * (Math.PI / 2.0);
+        shapes[4][i3] = rGal * Math.cos(angleGal) + (Math.random() - 0.5) * 0.5;
+        shapes[4][i3 + 1] = (Math.random() - 0.5) * 2.0 + Math.sin(rGal * 0.38) * 1.4;
+        shapes[4][i3 + 2] = rGal * Math.sin(angleGal) + (Math.random() - 0.5) * 0.5;
+      }
+
+      var currentPositions = new Float32Array(shapes[0]);
+
+      var geometry = new THREE.BufferGeometry();
+      geometry.setAttribute('position', new THREE.BufferAttribute(currentPositions, 3));
+      geometry.setAttribute('color', new THREE.BufferAttribute(colors, 3));
+
+      // Crisp small pinpoint dot size (matching Image 2)
+      var material = new THREE.PointsMaterial({
+        size: isMobile ? 0.16 : 0.18,
+        sizeAttenuation: true,
+        map: createSharpDotTexture(),
+        transparent: true,
+        opacity: 0.95,
+        vertexColors: true,
+        blending: THREE.AdditiveBlending,
+        depthWrite: false
+      });
+
+      var particleSystem = new THREE.Points(geometry, material);
+      scene.add(particleSystem);
+
+      var targetProgress = 0;
+      var currentProgress = 0;
+      var mouse = { x: 0, y: 0, targetX: 0, targetY: 0 };
+      var isRendering = true;
+
+      function updateScroll() {
+        var maxScroll = document.documentElement.scrollHeight - window.innerHeight;
+        if (maxScroll <= 0) return;
+        targetProgress = Math.min(Math.max(window.scrollY / maxScroll, 0), 1);
+      }
+
+      window.addEventListener('scroll', updateScroll, { passive: true });
+      updateScroll();
+
+      window.addEventListener('pointermove', function (e) {
+        mouse.targetX = (e.clientX / window.innerWidth) * 2 - 1;
+        mouse.targetY = -(e.clientY / window.innerHeight) * 2 + 1;
+      }, { passive: true });
+
+      window.addEventListener('resize', function () {
+        camera.aspect = window.innerWidth / window.innerHeight;
+        camera.updateProjectionMatrix();
+        renderer.setSize(window.innerWidth, window.innerHeight);
+        renderer.setPixelRatio(Math.min(window.devicePixelRatio, 2));
+        updateScroll();
+      });
+
+      document.addEventListener('visibilitychange', function () {
+        isRendering = !document.hidden;
+      });
+
+      function lerp(a, b, t) {
+        return a + (b - a) * t;
+      }
+
+      var clock = new THREE.Clock();
+
+      function animate() {
+        requestAnimationFrame(animate);
+        if (!isRendering) return;
+
+        var delta = Math.min(clock.getDelta(), 0.05);
+        var time = clock.getElapsedTime();
+
+        currentProgress = lerp(currentProgress, targetProgress, 0.065);
+        mouse.x = lerp(mouse.x, mouse.targetX, 0.05);
+        mouse.y = lerp(mouse.y, mouse.targetY, 0.05);
+
+        // Map scroll to 4 segments between 5 shapes
+        var scaledP = currentProgress * 4;
+        var shapeIndex1 = Math.floor(scaledP);
+        var shapeIndex2 = Math.min(shapeIndex1 + 1, 4);
+        var localT = scaledP - shapeIndex1;
+        var smoothT = localT * localT * (3 - 2 * localT);
+
+        var posAttr = geometry.attributes.position;
+        var pArr = posAttr.array;
+        var s1 = shapes[shapeIndex1];
+        var s2 = shapes[shapeIndex2];
+
+        // Organic micro-motion
+        var waveAmp = 0.12 + Math.sin(time * 0.8) * 0.04;
+
+        for (var i = 0; i < particleCount; i++) {
+          var i3 = i * 3;
+          var targetX = lerp(s1[i3], s2[i3], smoothT);
+          var targetY = lerp(s1[i3 + 1], s2[i3 + 1], smoothT);
+          var targetZ = lerp(s1[i3 + 2], s2[i3 + 2], smoothT);
+
+          var wave = Math.sin(time * 1.3 + i * 0.015) * waveAmp;
+          var waveCos = Math.cos(time * 1.1 + i * 0.012) * waveAmp;
+
+          pArr[i3] = targetX + wave;
+          pArr[i3 + 1] = targetY + waveCos;
+          pArr[i3 + 2] = targetZ + wave * 0.5;
+        }
+        posAttr.needsUpdate = true;
+
+        // Continuous planetary rotation + subtle mouse parallax
+        particleSystem.rotation.y = time * 0.03 + currentProgress * Math.PI * 1.3;
+        particleSystem.rotation.x = Math.sin(time * 0.02) * 0.06 + mouse.y * 0.16;
+        particleSystem.rotation.z = mouse.x * 0.14;
+
+        camera.position.x = lerp(camera.position.x, mouse.x * 2.2, 0.04);
+        camera.position.y = lerp(camera.position.y, mouse.y * 1.6, 0.04);
+        camera.lookAt(0, 0, 0);
+
+        renderer.render(scene, camera);
+      }
+
+      animate();
+    })();
+
+    // ─── APPLE LIQUID GLASS CURSOR REFLECTION CONTROLLER ───
+    (function () {
+      var glassCards = document.querySelectorAll('.exp, .proj-card, .service-card, .contact-card, .cert-card, .code-window, .stats-grid');
+      glassCards.forEach(function (card) {
+        card.addEventListener('pointermove', function (e) {
+          var rect = card.getBoundingClientRect();
+          var x = e.clientX - rect.left;
+          var y = e.clientY - rect.top;
+          card.style.setProperty('--mouse-x', x + 'px');
+          card.style.setProperty('--mouse-y', y + 'px');
+        }, { passive: true });
+
+        card.addEventListener('pointerleave', function () {
+          card.style.setProperty('--mouse-x', '-500px');
+          card.style.setProperty('--mouse-y', '-500px');
+        }, { passive: true });
+      });
     })();
   </script>
 
