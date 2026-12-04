@@ -1,0 +1,174 @@
+{
+  "origin": "https://parthik-portfolio.web.app",
+  "name": "Parthik Pankhaniya",
+  "role": "Full Stack .NET & Angular Developer",
+  "email": "parthikpk0001@gmail.com",
+  "whatsapp": "918780506484",
+  "location": "Rajkot, Gujarat, India",
+  "linkedin": "https://www.linkedin.com/in/parthik-pankhaniya/",
+  "github": "https://github.com/parthik-pankhaniya-7",
+  "resume": "/Parthik_Pankhaniya_FullStack_DotNet_Resume.pdf",
+  "contactEndpoint": "",
+  "pages": {
+    "/": {
+      "title": "Parthik Pankhaniya | Full Stack .NET & Angular Developer",
+      "description": "Parthik Pankhaniya builds ASP.NET Core APIs, Angular applications, and SQL Server systems. Explore selected work, experience, and ways to get in touch."
+    },
+    "/about": {
+      "title": "About | Parthik Pankhaniya",
+      "description": "Meet Parthik Pankhaniya, a full-stack .NET and Angular developer in Rajkot. Explore his engineering philosophy, career journey, and education."
+    },
+    "/experience": {
+      "title": "Experience | Parthik Pankhaniya",
+      "description": "Explore Parthik Pankhaniya’s .NET development experience across enterprise APIs, Angular back-office workflows, SQL Server, and release validation."
+    },
+    "/projects": {
+      "title": "Projects | Parthik Pankhaniya",
+      "description": "Browse Parthik Pankhaniya’s case studies in enterprise administration, AI chatbot integration, payments, and ASP.NET Core architecture."
+    },
+    "/skills": {
+      "title": "Skills | Parthik Pankhaniya",
+      "description": "See how Parthik Pankhaniya uses C#, ASP.NET Core, Angular, SQL Server, and CI/CD tools in practical engineering work."
+    },
+    "/contact": {
+      "title": "Contact | Parthik Pankhaniya",
+      "description": "Contact Parthik Pankhaniya about full-stack .NET and Angular roles, freelance projects, or API and integration work."
+    },
+    "/404": {
+      "title": "Page Not Found | Parthik Pankhaniya",
+      "description": "The requested page could not be found. Return to Parthik Pankhaniya’s portfolio or browse selected projects."
+    }
+  },
+  "projects": [
+    {
+      "slug": "enterprise-trading-administration",
+      "name": "Enterprise Trading & Administration Platform",
+      "eyebrow": "Enterprise software",
+      "category": "Full stack",
+      "summary": "How I helped make administration workflows easier to operate, test, and audit.",
+      "description": "A case study in testing auditable enterprise admin workflows across Angular, ASP.NET Core, SQL Server, and server-side components.",
+      "stack": [
+        "Angular",
+        "ASP.NET Core",
+        "SQL Server",
+        "Jenkins"
+      ],
+      "problem": "Admin actions had to work consistently across the back office, API, and services, with clear confirmation and an audit trail.",
+      "architecture": "An Angular back office called ASP.NET Core APIs. Server-side services executed operational commands; SQL-backed records supported auditability.",
+      "challenge": "A passing UI check did not prove that the downstream service executed the command or that the action was recorded.",
+      "solution": "I validated the end-to-end workflow in UAT, checking two-step confirmation, command execution, and audit entries before restoring the test configuration.",
+      "outcome": "Six administrative commands were verified in UAT. This is a test result, not a claim about live adoption or production throughput.",
+      "provenance": "Professional work",
+      "evidence": {
+        "owned": "On the Multiicon team, I ran end-to-end UAT for six back-office commands and checked confirmation, downstream execution, and audit records.",
+        "decision": "Treat confirmation, the service response, and the audit trail as separate checks. A success message alone is not proof.",
+        "verified": "All six command workflows passed in UAT. I restored temporary test settings afterward. This is not a production usage metric."
+      }
+    },
+    {
+      "slug": "ai-chatbot-platform",
+      "name": "AI Chatbot Platform",
+      "eyebrow": "External APIs",
+      "category": "AI integration",
+      "summary": "A chatbot that connects a user workflow to an AI service through a .NET backend.",
+      "description": "Explore the AI chatbot case study and the design choices behind keeping provider integration separate from application logic.",
+      "stack": [
+        "C#",
+        "ASP.NET Core",
+        "REST APIs",
+        "AI integration"
+      ],
+      "problem": "A product chat interface needs useful responses without exposing provider credentials or errors to the browser.",
+      "architecture": "The UI communicates with a backend boundary; the backend handles the external AI integration.",
+      "challenge": "A slow or failed provider call should not be confused with a successful response.",
+      "solution": "Keep provider communication behind the API so the UI can distinguish a result from an integration error.",
+      "outcome": "The public summary describes the integration. Adoption, latency and usage metrics are not published.",
+      "provenance": "Personal build"
+    },
+    {
+      "slug": "payments-notifications-hub",
+      "name": "Payment & Notification Integration Hub",
+      "eyebrow": "Service integrations",
+      "category": "Integrations",
+      "summary": "Connecting payment providers to application workflows and customer notifications.",
+      "description": "A payment integration case study covering provider callbacks, application payment state, and notification workflows.",
+      "stack": [
+        "C#",
+        "ASP.NET Core",
+        "Payment APIs",
+        "SMTP"
+      ],
+      "problem": "An application needs payment status and customer notifications to reflect the same transaction outcome.",
+      "architecture": "The .NET backend integrates with payment and notification services and owns the application’s workflow state.",
+      "challenge": "Browser confirmation alone is not a reliable signal that a payment completed.",
+      "solution": "Keep provider callbacks and state transitions on the server, then trigger notifications from the application’s payment state.",
+      "outcome": "Public examples can describe the integration boundaries; transaction volumes and conversion figures are not published.",
+      "provenance": "Client work"
+    },
+    {
+      "slug": "clean-architecture-web-api",
+      "name": "Clean Architecture Web API Template",
+      "eyebrow": "Backend design",
+      "category": "Backend",
+      "summary": "An ASP.NET Core starting point organized around clear application and infrastructure boundaries.",
+      "description": "A case study in structuring a maintainable ASP.NET Core Web API with clear responsibilities and testable application logic.",
+      "stack": [
+        "ASP.NET Core",
+        "C#",
+        "Entity Framework Core",
+        "SQL Server"
+      ],
+      "problem": "As endpoints grow, business logic and database access can become hard to change and test together.",
+      "architecture": "Application logic, infrastructure, and HTTP delivery are separated so external dependencies do not drive business rules.",
+      "challenge": "The design needs clear boundaries without introducing layers that add no value.",
+      "solution": "Keep endpoints focused on HTTP behavior and place use-case logic behind application-level interfaces.",
+      "outcome": "The template illustrates a maintainable starting structure. An exact public repository and benchmark are not listed.",
+      "provenance": "Reference template"
+    },
+    {
+      "slug": "resume-analytics-saas",
+      "name": "Resume Analytics SaaS",
+      "eyebrow": "Personal prototype",
+      "category": "Full stack",
+      "summary": "A shareable resume tracker with an owner dashboard and a separate admin view.",
+      "description": "A personal ASP.NET Core prototype for sharing a resume, recording opens by link slug, and showing visit totals in a dashboard.",
+      "stack": [
+        ".NET 8",
+        "ASP.NET Core Web API",
+        "Razor Pages",
+        "SQL Server"
+      ],
+      "problem": "A resume link can be easy to share without giving the owner any idea whether people open it. I wanted a simple, user-owned view of basic activity rather than a complicated analytics product.",
+      "architecture": "An ASP.NET Core Web API handles accounts, resume records and the tracking endpoint. Razor Pages renders the owner dashboard, and SQL Server stores the underlying data. A shareable slug connects new opens to the relevant resume.",
+      "challenge": "Total visits and unique visits answer different questions. The dashboard needs to distinguish those counts without confusing a recorded open with a recruiter’s intent.",
+      "solution": "I built JWT login and role separation, a PDF upload flow, a slug-based tracking endpoint, and dashboard views for total visits, unique visits, and seven-day activity. An admin view is separate from an individual owner’s dashboard.",
+      "outcome": "The core tracking and dashboard flow is implemented as a personal project. Public adoption, production security hardening, and conversion metrics are not claimed.",
+      "provenance": "Personal build · prototype",
+      "evidence": {
+        "owned": "I built the .NET API, JWT login and roles, PDF upload, slug-based tracking, and separate owner and admin views.",
+        "decision": "Separate total opens from unique opens, and keep the owner dashboard separate from admin activity. An open is not a hiring signal.",
+        "verified": "The prototype implements upload, tracking, and dashboard views for total, unique, and seven-day activity. The sample on this page is illustrative; no live usage or production readiness is claimed."
+      }
+    },
+    {
+      "slug": "ai-stock-strategy-prototype",
+      "name": "AI Stock Strategy Prototype",
+      "eyebrow": "Personal experiment",
+      "category": "AI integration",
+      "summary": "A study in separating an AI-generated strategy response from the market data and application rules around it.",
+      "description": "An ASP.NET Core proof of concept combining MediatR, Gemini and mock market data for structured strategy generation.",
+      "stack": [
+        "ASP.NET Core",
+        "MediatR",
+        "Gemini API",
+        "CQRS"
+      ],
+      "problem": "I wanted to test how a .NET service could turn a market-data snapshot into a structured AI response without mixing external API calls into the controller.",
+      "architecture": "The API sends a request through MediatR. A handler coordinates a Gemini integration and uses mock market data in the prototype instead of depending on a live market feed.",
+      "challenge": "An AI response can sound convincing even when the underlying data is incomplete or synthetic. The application boundary needs to make that limitation clear.",
+      "solution": "I kept the request flow separate from the provider integration and tested the concept with mock data so the inputs could be reproduced. Real-time data, historical simulation, and execution are distinct future concerns.",
+      "outcome": "The prototype demonstrates strategy generation with mock data. It is not a live trading system and does not demonstrate investment returns.",
+      "provenance": "Personal prototype"
+    }
+  ]
+}

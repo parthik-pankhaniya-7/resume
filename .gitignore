@@ -12,3 +12,7 @@ tools/
 # OS Files
 .DS_Store
 Thumbs.db
+
+# Local Firebase emulator diagnostics
+firebase-debug.log*
+firebase-emulator-debug.log*

@@ -1,0 +1,40 @@
+import { Component } from '@angular/core';
+import { RouterLink } from '@angular/router';
+import { experience, skillGroups } from '../content/content';
+import { CapabilityShowcase } from '../shared/capability-showcase';
+@Component({imports:[RouterLink],template:`
+<section class="wrap page">
+  <p class="eyebrow">01 / Profile</p><h1>About Parthik</h1>
+  <p class="lede">I’m a full-stack .NET and Angular developer based in Rajkot, Gujarat. I’m most useful where the UI, business rules, and database all have to agree.</p>
+  <div class="editorial profile-note"><div><p class="eyebrow">Engineering philosophy</p><h2>I want to know what really happened.</h2></div><div><p>A walkthrough that stops at the UI can miss a failed service call. I follow the request through the API and data layer, then check what the operator sees when something goes wrong.</p><p>I came up through .NET application work, then took on Angular flows and operational APIs. I still like to start with one concrete example before drawing the architecture.</p></div></div>
+  <div class="long-section field-notes"><article><h2>What drew me to software</h2><p>I studied Information Technology in Rajkot, first at Government Polytechnic and then at B. H. Gardi College. Working on a solar-generator project during my diploma taught me how much a result depends on testing the whole setup, not just a single component working on its own.</p><p>That habit carries into software. When I look at an application failure, I want to trace what the user did, what the API accepted, and what actually changed.</p></article><article><h2>How my work has changed</h2><p>Early .NET work taught me to ship application features and maintain code that already existed. Integrations pushed me to think about timeouts and provider callbacks. Working with Angular back offices added a different perspective: the user needs feedback even while the backend is still deciding what happened.</p></article></div>
+  <div class="grid two">
+    <article class="panel"><h2>How I build</h2><p>I start by tracing the user action through the application. I prefer explicit behavior, simple service boundaries, and tests that prove the complete workflow. For AI-assisted development, generated code still has to survive review and testing.</p></article>
+    <article class="panel"><h2>What I bring</h2><p>I work across C#, Angular, and SQL Server, from API and data design to diagnosing release issues. I distinguish what passed locally, what passed in UAT, and what actually shipped.</p></article>
+    <article class="panel"><h2>Career journey</h2><p>I started with .NET application development and grew into integrations, client-facing features, and enterprise administration workflows. My current work spans Angular back offices and operational APIs.</p><a class="text-link" routerLink="/experience">Explore my experience</a></article>
+    <article class="panel"><h2>Education</h2><ul class="clean-list"><li>Degree in Information Technology · B. H. Gardi College of Engineering & Technology</li><li>Diploma in Information Technology · Government Polytechnic, Rajkot</li></ul></article>
+    <article class="panel wide"><h2>Certifications</h2><ul class="clean-list"><li>Introduction to Generative AI · Google, March 2024</li><li>Introduction to Large Language Models · Google, March 2024</li><li>Introduction to Responsible AI · Google, March 2024</li></ul></article>
+  </div>
+  <div class="editorial long-section"><div><p class="eyebrow">Outside the day job</p><h2>Small projects for testing ideas</h2></div><div><p>I use side projects to explore ideas I can’t always try at work. A resume tracker gave me a practical reason to think about roles, links, and the difference between a total open count and a unique visit. An AI strategy prototype was a way to separate mock data from model output.</p><p><a class="text-link" routerLink="/projects/resume-analytics-saas">Resume Analytics SaaS</a> · <a class="text-link" routerLink="/projects/ai-stock-strategy-prototype">AI Stock Strategy Prototype</a></p></div></div>
+</section>`})
+export class About {}
+@Component({imports:[RouterLink],template:`
+<section class="wrap page"><p class="eyebrow">02 / Career</p><h1>Experience</h1><p class="lede">A progression from application features to owning workflows across the UI, API, data, and deployment.</p>
+<aside class="case-feature experience-evidence" aria-label="Recent engineering example"><div><p class="eyebrow">Recent engineering work</p><h2>Release checks across four layers</h2><p>I followed admin commands from the web interface through the API and socket server to the feed service. I checked confirmation and audit records, then reverted the UAT configuration.</p></div><dl class="feature-facts"><div><dt>Result</dt><dd>Six workflows passed UAT</dd></div><div><dt>Not assumed</dt><dd>Production rollout or user adoption</dd></div></dl></aside>
+<div class="timeline">@for(role of roles;track role.company){<article class="panel timeline-card" [id]="role.id"><p class="eyebrow">{{role.period}}</p><h2>{{role.company}}</h2><p class="role">{{role.position}} · {{role.scope}}</p><ul class="clean-list">@for(point of role.points;track point){<li>{{point}}</li>}</ul></article>}</div>
+<section class="long-section" aria-labelledby="experience-across-layers"><h2 id="experience-across-layers">What I work on across teams</h2>
+<div class="field-notes"><article><h3>Content administration</h3><p>Angular author forms and back-office content workflows have to match how editors work. On the API side, that includes fields, categories, and filtering rules that remain consistent between list and detail views.</p></article>
+<article><h3>Production and UAT checks</h3><p>For an operational change I separate a unit test from a real staging check. I look for the state the operator sees, the downstream confirmation, and the records that remain after the action.</p></article>
+<article><h3>Configuration and handover</h3><p>With Jenkins and IIS, deployment and verification are distinct. My handoff explains the environment that was checked, the behavior I observed, and any temporary test configuration I restored.</p></article></div>
+<a class="text-link" routerLink="/projects/enterprise-trading-administration">Read the enterprise case study</a></section></section>`})
+export class Experience { readonly roles = experience; }
+@Component({imports:[RouterLink,CapabilityShowcase],template:`
+<section class="wrap page"><p class="eyebrow">04 / Toolset</p><h1>Technical skills</h1><p class="lede">The tools I use, the problems I solve with them, and working examples you can try.</p>
+<app-capability-showcase/>
+<div class="grid two">@for(group of groups;track group.title){<article class="panel"><h2>{{group.title}}</h2><p>{{group.example}}</p><ul class="chips" aria-label="Technologies">@for(tag of group.tags;track tag){<li>{{tag}}</li>}</ul><a class="text-link" [routerLink]="group.path">See it in practice</a></article>}</div>
+<section class="long-section" aria-labelledby="skills-in-use"><h2 id="skills-in-use">How the tools fit together</h2><div class="field-notes">
+<article><h3>From Angular to SQL</h3><p>For a filtered internal listing, I start with what the Angular screen shows and how a user changes the query. The API defines the request and owns pagination, and SQL Server handles the filtering and sorting close to the data.</p></article>
+<article><h3>From a provider callback to product state</h3><p>With payment integrations, I distinguish the provider’s callback from the state our app shows. A notification is downstream of confirmed state, not a replacement for it.</p></article>
+<article><h3>Where AI tools help</h3><p>For the portfolio’s career marker, Codex helped implement a pulsing dot. A browser check caught that the first version stopped pulsing when WebGL was unavailable. I separated the CSS marker from WebGL, then checked that only the current role pulsed and that the pause control still worked.</p></article>
+</div></section></section>`})
+export class Skills { readonly groups = skillGroups; }
